@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:28:10+00:00",
+ "generated": "2026-11-29T21:47:35+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,84 @@
    "summary": "Smooth-coated otters are being seen more often along the Klang River in Kuala Lumpur, which conservationists read as a sign of improving water. Some have moved into residential areas and raided fish ponds, and officials are urging residents to adapt rather than harm them."
   },
   {
+   "id": "aa0e4fd27168",
+   "feed": "kk",
+   "title": "Barnard 68: Peering Into a Dark Molecular Cloud",
+   "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+   "date": "2026-11-29T18:52:07+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg?w=2048&h=2048&fit=clip",
+   "why": "This classic astronomical target offers a striking visual demonstration of how dense interstellar dust blocks visible light. It's a wonderful reminder of the opaque structures hiding in our galactic neighborhood.",
+   "dept": "from the what-are-all-those-stars-doing-behind-there dept.",
+   "summary": "Astronomers highlight Barnard 68, a prominent dark molecular cloud where a dense concentration of dust and molecular gas absorbs nearly all visible light from background stars, creating an eerie cosmic void."
+  },
+  {
+   "id": "900f30523f4e",
+   "feed": "kk",
+   "title": "New Formation Models Suggest Earth-Class Planet Lurks Beyond Pluto",
+   "link": "https://www.universetoday.com/articles/new-model-suggests-earth-class-planet-lurks-beyond-pluto",
+   "date": "2026-11-29T18:51:07+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/Planet_X2_-_artistic_impression_20261129_030902.png",
+   "why": "The ongoing hunt for a distant planetary body in our solar system continues to yield fascinating theoretical models. Examining formations past 50 astronomical units helps refine our understanding of the outer Kuiper Belt.",
+   "dept": "from the outer-reaches-of-the-neighborhood dept.",
+   "summary": "Formation and evolution models of the solar system beyond the main Kuiper Belt at 50 astronomical units continue to support the hypothesis that a large planetary object orbits far beyond Neptune and Pluto."
+  },
+  {
+   "id": "0a6cee29ae14",
+   "feed": "kk",
+   "title": "FARTing Packets Over the Mountains with Amateur Radio SDR",
+   "link": "https://hackaday.com/2026/11/28/farting-packets-over-the-mountains-with-linht-sdr/",
+   "date": "2026-11-29T18:50:07+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/11/fart-mokra-yagi-1536x864-1.jpg",
+   "why": "Combining software-defined radios with custom networking protocols is peak hacker engineering. Using a handheld Linux SDR to transmit TCP/IP packets on the 70cm amateur band proves that old networking ideas refuse to die.",
+   "dept": "from the packet-radio-acronyms-we-can-get-behind dept.",
+   "summary": "A developer built a custom TCP/IP-based packet networking protocol called Fast Amateur Radio Transport to push network traffic over a handheld software-defined radio operating on the 70cm amateur band."
+  },
+  {
+   "id": "666d5a9142f1",
+   "feed": "kk",
+   "title": "ESP32 DevKit Becomes a Retro-Style Desk Gadget with Touchscreen",
+   "link": "https://hackaday.com/2026/11/28/esp32-devkit-becomes-retro-style-desk-gadget/",
+   "date": "2026-11-29T18:49:07+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/11/phosphor-board-3d.webp",
+   "why": "Hardware hacking projects that emulate retro aesthetics while leveraging modern touchscreens are always delightful. This desk gadget manages to pack clock, weather, and games into a clever retro casing.",
+   "dept": "from the commodore-64-in-your-pocket dept.",
+   "summary": "Makers have transformed a wide touchscreen ESP32 development kit into a retro-styled desk gadget featuring a clock, weather display, internet radio, and games styled after classic computers like the Amiga and Commodore 64."
+  },
+  {
+   "id": "0ff532d5e012",
+   "feed": "kk",
+   "title": "NASA Tests Strawberries and Lemon Basil for Future Deep Space Menus",
+   "link": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/",
+   "date": "2026-11-29T18:48:07+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/bps/space-crops/SpaceCrops_thanksgiving.jpg?w=1366&h=618&fit=clip",
+   "why": "Long-duration spaceflight requires looking beyond pre-packaged rations to fresh crop life support systems. Testing specific produce varieties in controlled environments provides critical data for future lunar and Martian habitats.",
+   "dept": "from the fresh-salad-in-orbit dept.",
+   "summary": "As part of preparations for deep space exploration, NASA researchers studying bioregenerative life support have identified strawberries, cucumbers, and lemon basil as promising crop candidates for future lunar and Martian missions."
+  },
+  {
+   "id": "40d69a84989b",
+   "feed": "kk",
+   "title": "Rare Thanksgiving Tornado Outbreak Stunns Washington State",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuWFU5RFNqT1FhTURaWjFtbGdTbmxNVTA2dE9nUnZ1eHF3RDA3aUctc1Jvc01vVDdXWWQ2RXIyZ3pQVHZUeTRfWXVKdVQ3RlJzMGpzSjUwZzQwWG5uWmdyME9TYkJ4SHo1RGdiUHBaVzRSbGVLTnNvRmExSzhhZw?oc=5",
+   "date": "2026-11-29T18:47:07+00:00",
+   "category": "Weather & Meteorology",
+   "source": "news.google.com",
+   "image": "",
+   "why": "Severe weather events in regions unaccustomed to tornadoes make for significant meteorological study. A rare outbreak of winter tornadoes in Western Washington provides a stark reminder of local storm history.",
+   "dept": "from the unexpected-holiday-meteorology dept.",
+   "summary": "A rare series of tornado warnings and confirmed touchdown reports struck Western Washington over the Thanksgiving holiday, prompting local meteorologists to review regional storm records."
+  },
+  {
    "id": "167ade5375fe",
    "feed": "kk",
    "title": "Evaluating the Economic Feasibility of Orbital AI Data Centers",
@@ -3056,84 +3134,6 @@
    "why": "Rescuing capable legacy hardware from planned obsolescence is an endlessly satisfying engineering exercise. This project demonstrates clever reverse engineering and practical circuit modification.",
    "dept": "from the hardware retrofitting dept.",
    "summary": "A resourceful hacker successfully modernized a classic PreSonus Firestudio Project audio interface by replacing its obsolete FireWire controller with an XMOS-based USB audio setup. By carefully tracing digital audio signals and maintaining equal-length conductors, the project brings eight inputs and outputs to modern machines."
-  },
-  {
-   "id": "d679bdf8e9a2",
-   "feed": "kk",
-   "title": "Sound Waves from Sunspots Launch Plasma Jets Across the Sun",
-   "link": "https://www.universetoday.com/articles/sound-waves-from-sunspots-launch-fiery-plasma-jets-across-the-sun",
-   "date": "2026-11-21T01:28:16+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/DKIST-First-Sunspot_20261120_145705.jpg",
-   "why": "Understanding the mechanisms behind coronal heating remains one of solar physics' most compelling challenges. Tracking these dynamic fibrils brings us one step closer to explaining our star's extreme outer temperatures.",
-   "dept": "from the solar physics dept.",
-   "summary": "New research published in The Astrophysical Journal details the tracking of roughly two hundred dynamic fibrils—jet-like bursts of plasma launched from the Sun's surface. These observations help solve the enduring mystery of why the Sun's outer atmosphere is hundreds of times hotter than its core."
-  },
-  {
-   "id": "cd4bc36b3b78",
-   "feed": "kk",
-   "title": "Morse Code Message Shines into the Night Sky for Voyager 1",
-   "link": "https://science.nasa.gov/image-article/apod-2026-november-20-v-g-r/",
-   "date": "2026-11-21T01:27:16+00:00",
-   "category": "Astrophotography",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/IMG_4364N_Kyriazis.jpg?w=2048&h=2048&fit=clip",
-   "why": "Blending amateur astronomy techniques with a tribute to humanity's most distant emissary makes for a delightful astrophotography project. It highlights both technical creativity and enduring cosmic curiosity.",
-   "dept": "from the interstellar signals dept.",
-   "summary": "Observers at the Emirates Astronomical Observatory used a flashlight beam to trace a Morse code call sign into a time-exposure night sky photo. The message spelled 'V-G-R' to honor fans of interstellar spaceflight and the distant Voyager 1 spacecraft."
-  },
-  {
-   "id": "8dee6826c203",
-   "feed": "kk",
-   "title": "Astronomers Watch a Stellar Merger in Real Time",
-   "link": "https://www.universetoday.com/articles/this-is-the-first-time-astronomers-have-seen-one-of-these-stellar-mergers",
-   "date": "2026-11-20T20:42:24+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/2000x1346_20261119_194213.jpg",
-   "why": "Witnessing a binary star system spiral together and create a luminous red nova gives astrophysicists a front-row seat to stellar evolution in action. It is a fantastic piece of observational astronomy that turns abstract theory into real-time discovery.",
-   "dept": "from the stellar cartography dept.",
-   "summary": "When a primary star draws material away from its companion, the shared envelope exerts drag, causing the two stars to spiral inward. For the very first time, astronomers have observed this catastrophic stellar merger as it happened, offering new clues into the formation of luminous red novas."
-  },
-  {
-   "id": "70c9cc171aa8",
-   "feed": "kk",
-   "title": "Tiny Grains of Sand Reveal Wind Speeds on Alien Worlds",
-   "link": "https://www.universetoday.com/articles/tiny-grains-of-sand-act-as-cosmic-speedometers-for-alien-winds",
-   "date": "2026-11-20T20:41:24+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/7135_MRO-HIRISE-Mars-Nilli-Patera-Dune-Field-Activity-PIA18818-full2_20261120_115719.jpg",
-   "why": "Planetary scientists have long used dune orientation as a weather vane, but figuring out wind velocity has remained tricky. This new research adds a clever mechanical dimension to planetary science using basic sand grains.",
-   "dept": "from the interplanetary meteorology dept.",
-   "summary": "Scientists have determined that the size and orientation of sand dunes across the solar system can act as cosmic speedometers. Researchers at Stanford showed that dune morphology can reveal how fast alien winds are blowing, solving a long-standing riddle in planetary meteorology."
-  },
-  {
-   "id": "10b686047fba",
-   "feed": "kk",
-   "title": "Repurposing E-Paper Price Tags Into Miniature Desktop Picture Frames",
-   "link": "https://hackaday.com/2026/11/20/e-paper-price-tags-become-picture-frames/",
-   "date": "2026-11-20T20:40:24+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/Screenshot-2026-11-19-162940-e1795066509203.png",
-   "why": "Hacking commodity hardware with custom firmware always makes for a satisfying project. This work transforms mundane retail displays into charming, low-power browser-connected photo frames.",
-   "dept": "from the electronic shelf label hacks dept.",
-   "summary": "Electronic shelf labels are finding a second life thanks to open firmware projects like pin16. By flashing Solum e-paper price tags over a debug interface, makers can push custom four-color images via Bluetooth to build tiny, battery-efficient slideshow frames."
-  },
-  {
-   "id": "53d24cf57550",
-   "feed": "kk",
-   "title": "A Browser Game Where You Compete by Crashing Real Microcontrollers",
-   "link": "https://hackaday.com/2026/11/19/crashing-microcontrollers-competitively/",
-   "date": "2026-11-20T20:39:24+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/brett-e1795068033981.webp",
-   "why": "Combining web applications with physical microcontroller stress tests is delightfully unhinged engineering. It turns server overload into an interactive, chaotic multiplayer sport.",
-   "dept": "from the distributed hardware abuse dept.",
-   "summary": "A new browser-based game pits players against each other in a race to secure festival toilets by digitally knocking on their doors. Each virtual knock increases the computational load on a real-world ESP8266 microcontroller until it runs out of memory, crashes, and reboots."
   }
  ]
 }
