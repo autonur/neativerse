@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:36:57+00:00",
+ "generated": "2026-12-06T21:55:06+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,71 @@
    "summary": "Palaeontologists working a site in Catalonia have pulled out a large section of titanosaur neck. Early study suggests it may not match any known species, which would add another long-necked giant to the Iberian roster from the end of the dinosaur age."
   },
   {
+   "id": "edde3080b0b1",
+   "feed": "kk",
+   "title": "Optimizing a Retro C64 3D Puzzle Game Using LLM Coding Assistance",
+   "link": "https://hackaday.com/2026/12/06/3d-puzzle-game-for-c64-uses-every-optimization-there-is/",
+   "date": "2026-12-06T20:55:51+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/promo-screen-big-banner.png",
+   "why": "This piece explores how coding assistance was applied to severe retro hardware constraints, showing a fascinating clever trick using character cells instead of pixel-by-pixel rendering to achieve 3D graphics on a Commodore 64.",
+   "dept": "from the infinite-patience-of-silicon dept.",
+   "summary": "Developers used coding agent tools to work around hardware limitations in creating LEST, a first-person 3D puzzle game for the Commodore 64 that renders a responsive 3D view using a 40x25 grid of custom character cells instead of heavy raycasting bitmaps."
+  },
+  {
+   "id": "88130e05489b",
+   "feed": "kk",
+   "title": "MESSENGER’s First Day in Mercury Orbit Captured by NASA APOD",
+   "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+   "date": "2026-12-06T20:54:51+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/mercuryMonoColorMap_messenger.jpg?w=1619&h=992&fit=clip",
+   "why": "A wonderful planetary science reminder of Mercury's extreme environment, contrasting Earth's 24-hour solar day with Mercury's sprawling 176-day solar cycle.",
+   "dept": "from the long-solar-days dept.",
+   "summary": "NASA's Astronomy Picture of the Day highlights archival imagery from the MESSENGER spacecraft detailing its mapping of Mercury's surface during the planet's exceptionally long solar day."
+  },
+  {
+   "id": "954aeec8e0d2",
+   "feed": "kk",
+   "title": "Mass Additive Manufacturing and Polyjet Printers Power Stop Motion Animation",
+   "link": "https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/",
+   "date": "2026-12-06T20:53:51+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png",
+   "why": "An insightful engineering look at modern manufacturing techniques solving traditional physical constraints in stop-motion film production.",
+   "dept": "from the frame-by-frame fabrication dept.",
+   "summary": "LAIKA's mass additive manufacturing facility utilizes advanced full-color polyjet 3D printers to produce thousands of unique interchangeable faces, hair styles, and clothing components for stop-motion characters without manual painting for every frame."
+  },
+  {
+   "id": "a9af5bac261d",
+   "feed": "kk",
+   "title": "New Physicist Tools Aim to Detect Dark Matter Signatures in Galaxies",
+   "link": "https://www.universetoday.com/articles/searching-for-the-fingerprints-of-dark-matter-in-the-universe",
+   "date": "2026-12-06T20:52:51+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/800px-CL002417-e1458502754804_20261202_172130.jpg",
+   "why": "Cosmology research seeking indirect evidence of dark matter is always compelling and speaks directly to fundamental mysteries in physics.",
+   "dept": "from the invisible-fingerprints dept.",
+   "summary": "Physicists have developed new investigative tools to search for the subtle fingerprints left by dark matter within galaxies and galaxy clusters, potentially bringing researchers closer to understanding its elusive nature."
+  },
+  {
+   "id": "91e684a1b2e3",
+   "feed": "kk",
+   "title": "Astronomers Find an Exceptionally Dim and Long-Lasting Supernova",
+   "link": "https://www.universetoday.com/articles/a-dim-long-lasting-supernova-that-defies-expectations",
+   "date": "2026-12-06T20:51:51+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/zwakste-supernova_NGC_6744_20261203_131348.jpg",
+   "why": "Stellar evolution surprises challenge our standard models of cosmic distance measurement, making unusual supernovae worthy of attention.",
+   "dept": "from the non-standard-candles dept.",
+   "summary": "Researchers have discovered an extraordinarily dim and long-lasting Type Ia supernova, prompting astronomers to reexamine how these stellar explosions behave and whether they remain reliable standard candles."
+  },
+  {
    "id": "853b3857fa15",
    "feed": "kk",
    "title": "NASA's Parker Solar Probe Captures the Sounds of the Solar Wind",
@@ -3069,71 +3134,6 @@
    "why": "Poul Anderson's enduring science fiction remains a touchstone for speculative fiction fans a century after his birth. Looking back at his prolific career highlights why reliable, imaginative world-building stands the test of time.",
    "dept": "from the timeless-space-opera dept.",
    "summary": "To mark the late author's 100th birthday, a retrospective looks back at five of Poul Anderson's most memorable short works and enduring contributions to speculative fiction."
-  },
-  {
-   "id": "35a6aa5b57f7",
-   "feed": "kk",
-   "title": "Euclid's Record-Setting Quasar Probes Black Hole Formation",
-   "link": "https://www.universetoday.com/articles/euclids-record-setting-quasar-probes-black-hole-formation",
-   "date": "2026-11-26T00:21:13+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/quasar_illustration_20261125_174042.jpg",
-   "why": "The ESA's Euclid Space Telescope has identified a record-setting quasar at redshift z=8.13, pushing our view back to about 630 million years after the Big Bang. Finding supermassive black holes this early in cosmic history is a major puzzle for astronomers, and each distant detection helps test theories of how they formed so quickly.",
-   "dept": "from the look-how-fast-they-grow dept.",
-   "summary": "Euclid's discovery breaks previous distance records by roughly 40 million years, giving scientists an unprecedented glimpse into the early universe. Capturing light from just 630 million years post-Big Bang helps researchers piece together how massive black holes grew so rapidly in the cosmic dawn."
-  },
-  {
-   "id": "b82c3a788338",
-   "feed": "kk",
-   "title": "A New Discovery is Re-Drawing the Map of the Milky Way",
-   "link": "https://www.universetoday.com/articles/a-new-discovery-is-re-drawing-the-map-of-the-milky-way",
-   "date": "2026-11-26T00:20:13+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/cq5dam.web.1280.1280_20261124_201307.jpg",
-   "why": "New research reveals that star formation is actively occurring right in the Milky Way's central bar, overturning previous assumptions and observations of other barred spiral galaxies. A PhD student's work demonstrates that a massive rotating structure near the galactic center drives shock fronts through gas clouds, sparking new stellar nurseries.",
-   "dept": "from the check-your-galactic-GPS dept.",
-   "summary": "Fresh observations show star formation happening within the Milky Way's central bar, contrary to past models. A massive rotating structure is compressing gas clouds with intense shock fronts, creating prime conditions for new stars to ignite near the core of our galaxy."
-  },
-  {
-   "id": "574972d3d635",
-   "feed": "kk",
-   "title": "Daisy Chaining Stepper Motors",
-   "link": "https://hackaday.com/2026/11/25/daisy-chaining-stepper-motors/",
-   "date": "2026-11-26T00:19:13+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/DSC_1176_edited_1dd27e30-f5b8-4135-b2d5-0197d679d29a-e1795599260716.webp",
-   "why": "Controlling dozens of stepper motors usually requires a rat's nest of wiring or complex multi-channel controller boards. This clever open project puts a smart ESP32-S3 and driver chip directly on each NEMA 17 motor, letting builders daisy-chain commands much like addressable LED strings.",
-   "dept": "from the addressable-hardware-hacks dept.",
-   "summary": "Josh Rogan's CANBUS Stepper project simplifies multi-motor setups by packing a microcontroller and driver onto a compact board mounted straight to each NEMA 17 motor. Commands are passed down the line from a single connected node, eliminating massive wiring harnesses for complex builds."
-  },
-  {
-   "id": "4e5d5a0b089a",
-   "feed": "kk",
-   "title": "Game Boy Museum on a Cart Gives the Gift of Knowledge",
-   "link": "https://hackaday.com/2026/11/25/game-boy-museum-on-a-cart-gives-the-gift-of-knowledge/",
-   "date": "2026-11-26T00:18:13+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/GB-Museum-Cart.png",
-   "why": "Distilling an entire online history museum onto a monochromatic 160x144 Game Boy screen is an incredible exercise in retro constraints and data packing. It highlights the ingenuity required to make readable text and images fit within tiny hardware footprints.",
-   "dept": "from the squeezed-into-sixteen-shades dept.",
-   "summary": "Developer Marcel managed to pack his entire Game Boy memorabilia museum onto a single standard game cartridge. Overcoming tight resolution limits and font spacing issues, the project preserves hardware variants and obscure peripherals right on vintage handheld hardware."
-  },
-  {
-   "id": "9bd33eb6715f",
-   "feed": "kk",
-   "title": "Touching a Spinner Makes Things Feel Sticky or Slippery, in VR",
-   "link": "https://hackaday.com/2026/11/25/touching-a-spinner-makes-things-feel-sticky-or-slippery-in-vr/",
-   "date": "2026-11-26T00:17:13+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/11/Surf-Roll-Device-banner.png",
-   "why": "Haptic feedback in virtual reality often relies on simple vibration rumble packs, but simulating actual surface texture requires clever perceptual tricks. By dynamically manipulating the relative speed of a touched wheel, researchers have figured out how to make virtual honey feel sticky and virtual oil feel slick.",
-   "dept": "from the mind-over-motor-friction dept.",
-   "summary": "The Surf-Roll virtual reality haptic project uses a spinning wheel under the user's fingertip to trick the brain into feeling friction. When the wheel spins faster or slower than expected relative to movement, virtual gobs of honey or oil feel remarkably tactile."
   }
  ]
 }
