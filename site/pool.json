@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T16:39:04+00:00",
+ "generated": "2026-12-17T22:10:52+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1574,6 +1574,71 @@
    "why": "Year-end lists are a mixed bag, but one written by a working clawhammer banjo player tends to lean toward the stuff that actually gets played at home and in the van. His stated bias is records rooted in the tradition but with their own stamp, which is a fair description of most of what this feed likes in the genre.",
    "dept": "from the old-time-new-time dept.",
    "summary": "Musician Brad Kolodner picks ten bluegrass and roots albums from 2026 that he kept returning to, favouring artists who respect the old-time and bluegrass traditions while pushing them somewhere new. The list leads with a record that sits between old-time and bluegrass."
+  },
+  {
+   "id": "d3a5446d7884",
+   "feed": "kk",
+   "title": "Geiger-Müller Counter Provides True Randomness via Nuclear Decay",
+   "link": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
+   "date": "2026-12-17T19:19:22+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png",
+   "why": "A maker in France has built an open system utilizing an Arduino Uno R4 WiFi and a Geiger-Müller counter to stream true random numbers generated from ambient background radiation and cosmic rays. It is a fantastic hardware project that offers a tangible alternative to pseudo-random number generators.",
+   "dept": "from the true-entropy-at-last dept.",
+   "summary": "An open-source website built in France serves up live random data derived from ambient nuclear decay, X-rays, and cosmic rays captured by a Geiger-Müller counter hooked to an Arduino. The system timestamps each radioactive decay and corrects for oscillator drift to stream raw entropy online."
+  },
+  {
+   "id": "dd825321b063",
+   "feed": "kk",
+   "title": "Twelve-Day Composite Highlights Chromospheric Filaments on the Sun",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+   "date": "2026-12-17T19:18:22+00:00",
+   "category": "Astrophotography",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg",
+   "why": "This astrophotography piece features a 12-day hydrogen-light composite of the Sun, inverted in brightness to emphasize cooler plasma filaments across the solar chromosphere. It provides a striking visual and educational look at solar rotation and magnetic activity.",
+   "dept": "from the fuzzy-tennis-ball dept.",
+   "summary": "A 12-day hydrogen-light composite image of the Sun from May 2026 uses inverted brightness to highlight cooler, dark plasma filaments in the solar chromosphere. As the Sun rotates, the intricate pattern of its magnetically active surface comes into clear focus."
+  },
+  {
+   "id": "8c83729a5462",
+   "feed": "kk",
+   "title": "Makers Build WiFi Detector Driven by Vintage Analog Voltmeter",
+   "link": "https://hackaday.com/2026/12/16/wifi-detector-uses-vintage-analog-dial/",
+   "date": "2026-12-17T19:17:22+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Meter_image_1-1-e1797485986942.png",
+   "why": "Combining vintage hardware with modern 2.4 GHz RF detection is a classic maker project that bridges eras cleanly. Using a pre-WWII DC volt-ammeter to visualize wireless signal strength provides a wonderful physical interface for invisible networks.",
+   "dept": "from the anachronistic-packet-inspection dept.",
+   "summary": "Makers created an open-source WiFi detector that routes 2.4 GHz antenna signals through an AD8317 logarithmic amplifier and an Arduino Nano to drive a pre-World War II DC volt-ammeter. The physical needle moves dynamically in response to local wireless network signal strength."
+  },
+  {
+   "id": "1a735d1a2cc7",
+   "feed": "kk",
+   "title": "Astrobiologist Hypothesizes Hungry Martian Microbes in Thin Atmosphere",
+   "link": "https://www.universetoday.com/articles/could-hungry-martian-microbes-be-breathing-in-the-red-planets-thin-air",
+   "date": "2026-12-17T19:16:22+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/Ds2_20261216_205736.jpg",
+   "why": "While NASA's mantra has long been 'follow the water' in the search for Martian life, a new preprint hypothesis suggests previous rovers might have been looking for the wrong metabolic signatures entirely. It offers a fascinating perspective on potential microbial life in extreme environments.",
+   "dept": "from the follow-the-hunger dept.",
+   "summary": "A new hypothesis from an astrobiologist suggests that rovers searching for life on Mars may have come up empty because they were looking for the wrong signatures. The preprint paper proposes that Martian microbes could be surviving on alternative metabolic processes in the planet's thin air."
+  },
+  {
+   "id": "b97e6730c341",
+   "feed": "kk",
+   "title": "NASA Hubble Space Telescope Captures Distant Supernova in ESO 480-G11",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+   "date": "2026-12-17T19:15:22+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&h=452&fit=clip",
+   "why": "The Hubble Space Telescope continues its vital contributions to measuring the Hubble Constant through precise observations of supernovae. This observation of supernova 2023ONO highlights ongoing astrophysical research into the expansion rate of the universe.",
+   "dept": "from the expanding-universe dept.",
+   "summary": "A new image from the NASA Hubble Space Telescope features supernova 2023ONO within its host galaxy, ESO 480-G11. The observation contributes to ongoing research program efforts to accurately measure the expansion rate of the universe."
   },
   {
    "id": "69b9eb80d3a2",
