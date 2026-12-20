@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T12:28:13+00:00",
+ "generated": "2026-12-20T18:31:06+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,71 @@
    "summary": "Reactor's Babylon 5 rewatch reaches the end of Crusade and sums up the series as a whole. The 1999 spin-off followed Captain Matthew Gideon and the advanced ship Excalibur while Earth sat under quarantine from the Drakh plague. Keith R.A. DeCandido weighs up what worked and what did not."
   },
   {
+   "id": "e19a8be57258",
+   "feed": "kk",
+   "title": "Modder Adds DVD Video Playback to the Sega Genesis",
+   "link": "https://hackaday.com/2026/12/20/a-dvd-player-for-the-sega-genesis/",
+   "date": "2026-12-20T14:32:48+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/sega-dvd-main.png",
+   "why": "Retro console hardware hacking continues to surprise as builders push 1990s expansion ports far beyond their original design specs. It's a fun look at adapting modern microcontrollers to vintage architectures.",
+   "dept": "from the what-could-possibly-go-wrong dept.",
+   "summary": "A hardware hobbyist has successfully streamed DVD video through a custom expansion cartridge and top-loading enclosure on a Sega Genesis. Using a Teensy 4.1 for decoding and a PGA2350 for data transfer, the build taps directly into the console's legacy expansion port."
+  },
+  {
+   "id": "ea706c8b34b7",
+   "feed": "kk",
+   "title": "Developer Builds Private 5G Cellular Network Using Consumer Hardware",
+   "link": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+   "date": "2026-12-20T14:31:48+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+   "why": "Deploying a private cellular network outside of major telecom infrastructure demonstrates the growing accessibility of open radio standards. It highlights practical implementations of DECT NR+ and software-defined radios.",
+   "dept": "from the somebody-tell-the-satellites dept.",
+   "summary": "A developer has constructed a private 5G network using Zynq-7020 systems-on-chip with an AD9363 software-defined radio base station communicating with Nordic nRF9151 modems. The project leverages open-source DECT NR+ implementations to create a star-layout cellular network."
+  },
+  {
+   "id": "9f75f78c01ed",
+   "feed": "kk",
+   "title": "Pinhole Panorama Captures a Year of Solar Arcs in Saint Petersburg, Russia",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+   "date": "2026-12-20T14:30:48+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&h=4397&fit=clip",
+   "why": "Solargraphs offer a stunning, contemplative view of celestial mechanics grounded entirely in simple, elegant DIY optics. This project beautifully compresses nearly a full year of Earth's orbital tilt into a single frame.",
+   "dept": "from the pinhole-to-the-cosmos dept.",
+   "summary": "An all-sky panorama project has captured 354 days of the Sun's daily arc above the horizon in Saint Petersburg, Russia. Using a specialized metal can camera, the resulting fisheye solargraph visually charts the annual drift of solar paths."
+  },
+  {
+   "id": "fca45f448be6",
+   "feed": "kk",
+   "title": "Earthshine Proposed as Cause for the Moon's Mottled Face",
+   "link": "https://skyandtelescope.org/astronomy-news/earthshine-may-have-given-the-moon-its-mottled-face/",
+   "date": "2026-12-20T14:29:48+00:00",
+   "category": "Astronomy and Space",
+   "source": "skyandtelescope.org",
+   "image": "",
+   "why": "Planetary science often reveals unexpected connections between orbiting bodies, changing how we understand geological asymmetries. This hypothesis gives a fresh perspective on the stark differences between the lunar near and far sides.",
+   "dept": "from the earthburn-investigation dept.",
+   "summary": "New research suggests that the distinct differences between the near and far sides of the Moon could be the result of early thermal and light exposure from Earth, informally dubbed Earthburn."
+  },
+  {
+   "id": "2b8d9c14dccc",
+   "feed": "kk",
+   "title": "Revisiting the Evidence for Lightning on Venus",
+   "link": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+   "date": "2026-12-20T14:28:48+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/20210415_image1_med_20261215_205957.jpg",
+   "why": "Investigating atmospheric phenomena on neighboring planets helps refine our models of planetary meteorology and chemistry. It's a great look at how scientists interpret indirect signals like whistler waves.",
+   "dept": "from the lightning-in-acid-clouds dept.",
+   "summary": "Astronomers examine whether Venus hosts lightning storms beneath its heavy carbon dioxide atmosphere. While the planet's severe weather conditions could theoretically generate such discharges, the conclusion relies on interpreting whistler wave signatures detected by spacecraft."
+  },
+  {
    "id": "a20309addcc7",
    "feed": "kk",
    "title": "James Webb Space Telescope Details Primordial Stars in Early Galaxy Hebe",
@@ -3069,71 +3134,6 @@
    "why": "Pushing the boundaries of multi-tool 3D printing, this project integrates fluid dispensing and electroplating right into a custom Voron tool-changer build. It highlights clever hardware hacking and custom firmware challenges for additive manufacturing.",
    "dept": "from the metal-where-the-plastic-is dept.",
    "summary": "Maker Johnson Che is developing a custom Voron 3D printer that goes beyond standard filament extrusion by incorporating an airbrush, an electrolyte dispenser, and an electroplating head. The experimental machine sprays conductive graphite paint and plates it with copper in real time."
-  },
-  {
-   "id": "9e9bd3adfd48",
-   "feed": "kk",
-   "title": "Automated Program Identifies Thousands of New Asteroids in Vera C. Rubin Observatory Data",
-   "link": "https://www.universetoday.com/articles/asteroid-sleuths-identify-6200-new-prospects-in-rubin-observatory-data",
-   "date": "2026-12-10T19:38:30+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/261210-rubin_20261210_172447.jpg",
-   "why": "The sheer volume of data generated by modern sky surveys requires automated discovery pipelines to keep pace. Sifting through a month of Vera C. Rubin Observatory observations to pull out thousands of new asteroid candidates demonstrates the power of modern astronomical data processing.",
-   "dept": "from the automated-space-sleuths dept.",
-   "summary": "Astronomers have added over 6,000 potential new asteroids and comets to their catalogs after deploying an automated search algorithm to sift through millions of observations from the Vera C. Rubin Observatory. The discovery was accomplished using just one month of survey data."
-  },
-  {
-   "id": "945fc01bdd99",
-   "feed": "kk",
-   "title": "NASA’s Chandra X-ray Observatory Confirms Record-Breaking Black Hole Pair in the United States",
-   "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
-   "date": "2026-12-10T00:05:43+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/chandra/2026/doubleagn.jpg?w=2048&h=2048&fit=clip",
-   "why": "Astronomers have found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe, using the Chandra X-ray Observatory. These cosmic giants sit just 570 light-years apart when the universe was about two billion years old. It's a striking discovery for astrophysics and high-resolution cosmic mapping.",
-   "dept": "from the -570-light-years-and-counting dept.",
-   "summary": "Astronomers using NASA's Chandra X-ray Observatory discovered a pair of supermassive black holes separated by only 570 light-years in the young universe. Located in the system MG B2016+112, these closely orbiting giants offer new clues about galactic evolution and black hole growth when the cosmos was roughly two billion years old."
-  },
-  {
-   "id": "78a94de3c552",
-   "feed": "kk",
-   "title": "Serving Open Models with vLLM, .NET, and Aspire",
-   "link": "https://devblogs.microsoft.com/dotnet/vllm-dotnet-aspire/",
-   "date": "2026-12-10T00:04:43+00:00",
-   "category": "DotNet and Development",
-   "source": "devblogs.microsoft.com",
-   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/vllm-dotnet-aspire-thumbnail.webp",
-   "why": "Bringing open-weight models closer to .NET applications via the Aspire Community Toolkit makes local AI workflows much smoother. It's a clean engineering solution for developers wanting to run inference using vLLM alongside C# apps.",
-   "dept": "from the local-gpus-only dept.",
-   "summary": "New integrations in the Aspire Community Toolkit allow developers to run open models using vLLM with just a few lines of C#. The guide walks through setting up the .NET AI Chat Web App template to query local documents securely within your own infrastructure."
-  },
-  {
-   "id": "3741b7b1d2c7",
-   "feed": "kk",
-   "title": "Nearby Galaxies Present New Challenges for Dark Matter Models",
-   "link": "https://www.universetoday.com/articles/nearby-galaxies-present-new-challenges-for-dark-matter",
-   "date": "2026-12-10T00:03:43+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/materia_falcon_20261209_232407.png",
-   "why": "A study of 136 nearby galaxies reveals a surprising discrepancy where inner regions contain less dark matter than advanced simulations predict. Highlighting observational anomalies in astrophysics fits the editorial profile well.",
-   "dept": "from the missing-mass-mystery dept.",
-   "summary": "A study of 136 nearby galaxies reveals that their inner regions contain less dark matter than advanced simulations predict. The discrepancy grows more pronounced in massive systems, giving astronomers fresh puzzles to solve regarding galaxy formation and evolution."
-  },
-  {
-   "id": "19bd58ed039c",
-   "feed": "kk",
-   "title": "Kodak Revives Microfilm Production for Long-Term Records Preservation",
-   "link": "https://hackaday.com/2026/12/09/kodak-revives-microfilm-for-long-term-records-preservation/",
-   "date": "2026-12-10T00:02:43+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/microfilm_hymz3242_wikimedia.jpg",
-   "why": "In an era of volatile digital storage and network threats, the return of physical microfilm is a fascinating historical loop. It highlights low-tech archiving resilience that outlasts modern servers.",
-   "dept": "from the analog-airgap-security dept.",
-   "summary": "Kodak has announced it is bringing back 16mm and 35mm microfilm production to meet growing demand from government agencies and libraries. The medium offers a claimed 500-year lifespan that is entirely immune to network intrusions and digital rot."
   }
  ]
 }
