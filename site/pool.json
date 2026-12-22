@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T15:55:46+00:00",
+ "generated": "2026-12-22T21:30:26+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,71 @@
    "summary": "Kottke links a short film about a craftsman who polishes antique Japanese swords. The work depends on removing as little metal as possible, leaving room for future restorations rather than finishing the blade for good."
   },
   {
+   "id": "cb7314143d69",
+   "feed": "kk",
+   "title": "NASA's Nancy Grace Roman Space Telescope Captures the Large Magellanic Cloud",
+   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "date": "2026-12-22T19:19:38+00:00",
+   "category": "Astronomy and Space",
+   "source": "nasa.gov",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
+   "why": "This stunning view of the Large Magellanic Cloud showcases the early imaging capabilities of NASA's Nancy Grace Roman Space Telescope. The image highlights a satellite galaxy of our Milky Way that spans an enormous area of the night sky.",
+   "dept": "from the some-galaxies-are-just-show-offs dept.",
+   "summary": "NASA released a high-resolution image of the Large Magellanic Cloud captured by the Nancy Grace Roman Space Telescope. The sprawling satellite galaxy covers an area of the sky significantly larger than a full moon."
+  },
+  {
+   "id": "8e0abed9d0f5",
+   "feed": "kk",
+   "title": "QR Scanning and Live Filters Arrive in CameraView v9 for .NET MAUI",
+   "link": "https://devblogs.microsoft.com/dotnet/whats-new-in-cameraview-v9/",
+   "date": "2026-12-22T19:18:38+00:00",
+   "category": "DotNet and Development",
+   "source": "devblogs.microsoft.com",
+   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/cameraview-v9-for-net-maui.webp",
+   "why": "This .NET MAUI update provides practical tools for developers working with camera sessions, image processing, and live video frames. It demonstrates how community toolkits expand cross-platform mobile capabilities.",
+   "dept": "from the point-and-shoot-in-csharp dept.",
+   "summary": "Version 9 of the .NET MAUI Community Toolkit introduces CameraView updates, allowing developers to read live camera frames in C#, add watermarks, and process image captures."
+  },
+  {
+   "id": "2359dad8b372",
+   "feed": "kk",
+   "title": "Unearthing the Nintendo Entertainment System's 1991 Minnesota Lottery Demo",
+   "link": "https://hackaday.com/2026/12/22/the-nes-was-almost-a-home-gambling-system/",
+   "date": "2026-12-22T19:17:38+00:00",
+   "category": "Curious Discoveries",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/NES-Console-Set_BG_white.jpg",
+   "why": "This fascinating piece of gaming and regional history highlights an era before modern online services, when home consoles were experimentally hooked up to dial-up networks.",
+   "dept": "from the couch-potato-wager dept.",
+   "summary": "Newly discovered demo software reveals that Minnesota nearly permitted residents to play the state lottery from their couches in 1991 using a modified Nintendo Entertainment System and a modem."
+  },
+  {
+   "id": "3e094ea1d76a",
+   "feed": "kk",
+   "title": "New Theoretical Framework Connects Dark Matter to Early Galaxy Formation",
+   "link": "https://www.universetoday.com/articles/new-study-suggests-looking-for-dark-matter-in-the-very-early-universe",
+   "date": "2026-12-22T19:16:38+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/The-Universe-Tentpole-What-was-it-like-at-the-beginning-of-the-Big-Bang_20260527_010404_20261222_003210.webp",
+   "why": "Theoretical astrophysics studies that bridge particle physics properties with observable cosmological structures help guide future observational campaigns.",
+   "dept": "from the cosmic-shadow-hunting dept.",
+   "summary": "Researchers led by the Shanghai Astronomical Observatory have established a new theoretical framework linking dark matter properties to early galaxy formation and cosmic reionization."
+  },
+  {
+   "id": "83834acbd5e6",
+   "feed": "kk",
+   "title": "NASA Awards Contract to Deliver Northrop Grumman's Moon Base Payload",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "date": "2026-12-22T19:15:38+00:00",
+   "category": "Astronomy and Space",
+   "source": "nasa.gov",
+   "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+   "why": "Lunar infrastructure development relies on sustained technology demonstrations capable of surviving extreme thermal and lighting cycles on the Moon.",
+   "dept": "from the surviving-the-lunar-night dept.",
+   "summary": "NASA has awarded a contract to deliver Northrop Grumman's Lunar Infrastructure Demonstration-1 payload to the lunar South Pole to test survive-the-night systems."
+  },
+  {
    "id": "306fcd7df540",
    "feed": "kk",
    "title": "NASA Lunar Reconnaissance Orbiter Extends Mission to 2040 Without Thruster Burns",
@@ -3069,71 +3134,6 @@
    "why": "Horology meets inventive mechanical engineering in this project that tackles the nonlinearity of air-powered movements. It is a wonderfully quirky approach to traditional watchmaking constraints.",
    "dept": "from the pneumatic-horology dept.",
    "summary": "After discovering that compressed air creates uneven power delivery in timepieces, a maker built a vacuum-piston-driven watch that achieves a much more consistent, albeit short-lived, power supply."
-  },
-  {
-   "id": "05007702f2b1",
-   "feed": "kk",
-   "title": "OpenAI and Ligo Biosciences Benchmark AI on Cryo-EM Molecular Structures",
-   "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-   "date": "2026-12-13T13:23:28+00:00",
-   "category": "AI and Agents",
-   "source": "openai.com",
-   "image": "",
-   "why": "Evaluating frontier AI models on complex biological data like cryo-electron microscopy tasks provides concrete insight into their analytical capabilities. It moves past generic hype into rigorous evaluation.",
-   "dept": "from the structural-biology dept.",
-   "summary": "OpenAI and Ligo Biosciences developed a benchmark suite of 100 cryo-EM tasks to test AI models on structural biology, with newer iterations matching expert results on simpler molecular structures."
-  },
-  {
-   "id": "c167b77c81d6",
-   "feed": "kk",
-   "title": "ALMA Data Suggests Black Holes May Not Suppress Star Formation After All",
-   "link": "https://www.universetoday.com/articles/alma-data-suggests-black-holes-may-not-supress-star-formation-after-all",
-   "date": "2026-12-13T00:08:14+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/STScI-01FMN264HYQDPA4QV6T8T17G98_20250910_182442_20261212_221748.jpg",
-   "why": "A major reanalysis of 13 years of archive data challenges longstanding assumptions about how active black holes impact their host galaxies. It helps astronomers narrow down the exact mechanisms of galactic evolution without relying on sensationalism.",
-   "dept": "from the interstellar-housekeeping dept.",
-   "summary": "Reanalysis of 13 years of ALMA archive data shows that active black holes do not systematically drain the central ~6,500 light-years of their host galaxies, narrowing the search for how galaxies shut down star formation."
-  },
-  {
-   "id": "10348abc01d8",
-   "feed": "kk",
-   "title": "Demonstrating Quantum Memory Based on a Waveguide Cavity",
-   "link": "https://hackaday.com/2026/12/12/demonstrating-quantum-memory-based-on-a-waveguide-cavity/",
-   "date": "2026-12-13T00:07:14+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/quantum_memory_setup_liu_et_al_phys_rev_lett_2026.jpg",
-   "why": "This research demonstrates a significant hardware milestone in quantum computing and networking: an integrated photonic quantum memory with high efficiency in a microscopic volume. It highlights tangible physical implementations over theoretical hype.",
-   "dept": "from the state-of-superposition dept.",
-   "summary": "Researchers demonstrated an integrated photonic quantum memory using a laser-etched waveguide cavity in a doped crystal substrate. The tiny device achieves roughly 90% efficiency for weak coherent pulses and 77.5% for time-bin qubits."
-  },
-  {
-   "id": "b851a3daee18",
-   "feed": "kk",
-   "title": "3200 Phaethon Identified as Parent of the Geminid Meteor Shower",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "date": "2026-12-13T00:06:14+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MSato_Phaethon-and-Geminids-v1.jpg?w=1590&h=1077&fit=clip",
-   "why": "This piece explains the orbital mechanics connecting a well-tracked near-Earth asteroid to one of the year's richest meteor showers, emphasizing observational science and celestial timing.",
-   "dept": "from the rocky-comet dept.",
-   "summary": "Based on its well-measured orbit, near-Earth asteroid 3200 Phaethon is recognized as the rocky parent body responsible for the annual Geminid meteor shower, offering ideal viewing conditions with the Moon out of view."
-  },
-  {
-   "id": "456d84ee0a64",
-   "feed": "kk",
-   "title": "Open-Source Spectrilux Project Brings Tight Color Control to Film Negative Scanning",
-   "link": "https://hackaday.com/2026/12/12/scanning-film-negatives-starts-with-tight-color-control/",
-   "date": "2026-12-13T00:05:14+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Spectrilux-5-banner.png",
-   "why": "An exemplary hardware and software maker project addressing a complex physical problem—light spectrum and color balance in film scanning—with a closed-loop DIY system.",
-   "dept": "from the analog-meets-digital dept.",
-   "summary": "The Spectrilux project provides an open-source alternative to commercial film scanners by utilizing a closed-loop system combining a flicker-free RGBW LED light panel with a spectral sensor right at the film plane to ensure accurate color balance."
   }
  ]
 }
