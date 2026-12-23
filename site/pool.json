@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:33:38+00:00",
+ "generated": "2026-12-23T19:03:40+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,97 @@
    "summary": "A Quanta columnist asks why laws describing wildly different phenomena, at wildly different scales, so often share the same mathematical form, starting from the resemblance between Newton's gravity and other inverse-square laws, and weighs the possible explanations."
   },
   {
+   "id": "7a350943d30d",
+   "feed": "kk",
+   "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "date": "2026-12-23T18:59:52+00:00",
+   "category": "Astronomy and Space",
+   "source": "nasa.gov",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
+   "why": "Curiosity has officially surpassed Opportunity to become the longest-operating surface mission on Mars, marking a monumental milestone for robotic planetary exploration. Celebrating with a selfie in Gale Crater, the rover continues its historic science operations after over 5,100 sols.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "NASA's Curiosity rover has broken the record for the longest-operating mission on the Martian surface, surpassing Opportunity after logging 5,112 sols in Gale Crater. The aging explorer captured a celebratory selfie to mark the milestone achievement in interplanetary operations."
+  },
+  {
+   "id": "c03d512c6527",
+   "feed": "kk",
+   "title": "NASA Advances Phase II Design for Kilometer-Wide Lunar Super Telescope",
+   "link": "https://www.universetoday.com/articles/nasa-moves-forward-on-phase-ii-design-for-a-kilometer-wide-super-telescope-on-the-moon",
+   "date": "2026-12-23T18:58:52+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/AeSI_20261223_151135.webp",
+   "why": "Building massive astronomical instruments on the Moon bypasses Earth-based atmospheric and seismic hurdles entirely. This NIAC Phase II concept offers a fascinating look at how future interferometers could dramatically improve deep-space resolution.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "NASA is moving forward with Phase II design studies for a massive interferometer concept located on the Moon's South Pole. Managed by Goddard Space Flight Center, the project aims to leverage lunar real estate to build a kilometer-wide telescope capable of resolving distant stars with unprecedented clarity."
+  },
+  {
+   "id": "b311fa4c370e",
+   "feed": "kk",
+   "title": "Hardware Showcase Details Portable Raman and ATR-FTIR Spectroscopy",
+   "link": "https://hackaday.com/2026/12/22/chemical-identification-by-atr-ftir/",
+   "date": "2026-12-23T18:57:52+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/spec.png",
+   "why": "Advanced analytical techniques like Raman and FTIR spectroscopy are shrinking from room-sized laboratory equipment down to portable form factors. Exploring how these meters operate under Linux gives engineers a wonderful glimpse into field-ready scientific hardware.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "A deep dive into advanced analytical meters showcases devices capable of combining Raman and attenuated total reflectance Fourier transform infrared spectroscopy. The hardware runs Linux, allowing remote operation via VNC while performing rapid chemical identification of various materials."
+  },
+  {
+   "id": "8d3c4e688ade",
+   "feed": "kk",
+   "title": "Web App Enables Browser-Based Writing to Sony MiniDiscs",
+   "link": "https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+   "date": "2026-12-23T18:56:52+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/PXL_20261222_211543724-2.jpg",
+   "why": "MiniDiscs represent a fascinating bridge era of portable magneto-optical audio technology that still commands a dedicated enthusiast following. Bridging modern web APIs with NetMD hardware proves that clever software can keep legacy hardware humming.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "Web MiniDisc Pro lets users transfer and convert audio files directly from a modern web browser to legacy Sony MiniDisc recorders using the NetMD USB protocol. The web application automatically handles ID3 tags for track naming, making it easier to keep classic portable audio gear alive."
+  },
+  {
+   "id": "6103f99085f8",
+   "feed": "kk",
+   "title": "NASA's JPL Develops MoonFall Drones for Lunar South Pole Exploration",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "date": "2026-12-23T18:55:52+00:00",
+   "category": "Astronomy and Space",
+   "source": "nasa.gov",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+   "why": "Following the incredible success of aerial exploration on Mars, NASA is adapting rotorcraft technology for the lunar environment. Designing propulsive drones for the Moon's challenging South Pole region opens up exciting new possibilities for surface scouting.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "Inspired by the success of the Ingenuity helicopter on Mars, NASA's Jet Propulsion Laboratory is actively developing the MoonFall mission. The concept features a trio of propulsive drones designed to scout the extreme terrain of the lunar South Pole during upcoming moonwalk simulations."
+  },
+  {
+   "id": "dc8d06f0388a",
+   "feed": "kk",
+   "title": "Maker Upgrades Smart Bird Feeder with Frigate and BirdNET-GO Integration",
+   "link": "https://hackaday.com/2026/12/23/crashing-the-bird-feeder-party/",
+   "date": "2026-12-23T18:54:52+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/birdfeeder.jpg",
+   "why": "Combining computer vision with acoustic bird-call recognition creates a robust, automated wildlife monitoring station. This project offers a delightful masterclass in tuning confidence thresholds and integrating MQTT pipelines for home automation hackers.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "A maker has upgraded a 3D-printed smart bird feeder using a Raspberry Pi 4 running Frigate for motion detection and BirdNET-GO for audio call identification. The system successfully cross-references visual models and audio signatures, having identified over 150 species visiting the backyard."
+  },
+  {
+   "id": "75ae0f90b02b",
+   "feed": "kk",
+   "title": "APOD Details Candidate Gamma-Ray Burst Lens Pair Observed by NASA Satellites",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+   "date": "2026-12-23T18:53:52+00:00",
+   "category": "Astrophotography",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg",
+   "why": "Gamma-ray bursts are among the most energetic events in the universe, and identifying lensed pairs helps astronomers probe deep-space cosmology. This APOD feature highlights the ongoing contribution of orbital observatories like Fermi and Swift.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "NASA's Astronomy Picture of the Day highlights a candidate gamma-ray burst lens pair detected by orbital spacecraft including the Fermi and Swift missions. The observations invite astronomers to determine whether closely timed high-energy flashes originate from a single lensed event or separate cosmic explosions."
+  },
+  {
    "id": "eb9e50e5f142",
    "feed": "kk",
    "title": "SpaceX Successfully Captures Starship Upper Stage and Super Heavy Booster in First Double Recovery",
@@ -3043,97 +3134,6 @@
    "why": "Planetary science missions provide rare opportunities to observe our home world from deep space as instruments undergo flight validation. It marks a major milestone for the journey to Jupiter's icy oceans.",
    "dept": "from the pale-blue-dot dept.",
    "summary": "The Europa Clipper spacecraft has completed its gravity-assist maneuvers and is now journeying toward the Jovian system. During its recent flyby, it captured final calibration images of Earth to test its scientific instruments before heading to the ice-covered moon Europa."
-  },
-  {
-   "id": "f4cd5e211da5",
-   "feed": "kk",
-   "title": "Artificial Intelligence Discovers Ancient Quasars Hidden in Deep-Sky Surveys",
-   "link": "https://www.universetoday.com/articles/ai-spots-ancient-quasars-hidden-in-deep-sky-surveys",
-   "date": "2026-12-15T03:26:34+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/Artists_rendering_ULAS_J11200641.jpg_750_20261213_024350.jpg",
-   "why": "AI applications in astronomy are shifting from experimental scripts to powerful engines of discovery, accelerating how researchers sift through massive cosmological archives.",
-   "dept": "from the looking-into-the-past dept.",
-   "summary": "Astronomers are increasingly utilizing artificial intelligence to analyze massive astronomical datasets, automate telescopes, and identify distant objects. Recent implementations have successfully uncovered ancient quasars hidden within deep-sky survey data."
-  },
-  {
-   "id": "e2b716ec4816",
-   "feed": "kk",
-   "title": ".NET and .NET Framework December 2026 Servicing Updates Released for Global Developers",
-   "link": "https://devblogs.microsoft.com/dotnet/dotnet-and-dotnet-framework-december-2026-servicing-updates/",
-   "date": "2026-12-15T03:25:34+00:00",
-   "category": "DotNet and Development",
-   "source": "devblogs.microsoft.com",
-   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/dotnet-dotnet-framework-december-2026.webp",
-   "why": "Keeping track of security patches and runtime lifecycles is essential for enterprise .NET developers maintaining stable, secure production applications.",
-   "dept": "from the patch-tuesday-survivors dept.",
-   "summary": "Microsoft has issued its December 2026 servicing updates for .NET 10 and .NET 11, bringing crucial security patches and non-security bug fixes. The release also reminds developers that older versions like .NET 8 and .NET 9 have reached end-of-support status."
-  },
-  {
-   "id": "56fa2c1dcec9",
-   "feed": "kk",
-   "title": "Maker Projects Heavy-Duty Light Beam Toward Passing Asteroids from Ground Station",
-   "link": "https://hackaday.com/2026/12/13/a-close-approach-shines-light-on-nearby-asteroids/",
-   "date": "2026-12-15T03:24:34+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/approach_feat.jpg",
-   "why": "Creative physical installations that bridge astronomy and mechanical engineering offer a striking visual reminder of near-Earth objects passing silently by our world.",
-   "dept": "from the point-the-lasers-upward dept.",
-   "summary": "A hobbyist engineer constructed an elaborate asteroid-tracking device that projects an intense orange light beam into the sky toward nearby near-Earth objects. Built using a custom stage-light illuminator and a heavy-duty pan tracking mount, the installation serves as a physical reminder of the active cosmos overhead."
-  },
-  {
-   "id": "50bd09166419",
-   "feed": "kk",
-   "title": "Puppy Farm in Vietnam Transforms Pine Forest Into Seasonal Winter Wonderland",
-   "link": "https://www.atlasobscura.com/places/puppy-farm-nong-tr-i-cun",
-   "date": "2026-12-15T03:23:34+00:00",
-   "category": "Curious Discoveries",
-   "source": "atlasobscura.com",
-   "image": "https://img.atlasobscura.com/rivvImRPLh-oGceLxattPZmSmoQDJmvpZ7jW0XlNcic/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iNjI4/ZDYxMS01YTBjLTRj/ODctYmM1OC04M2Zi/NTZkOWE2YmQ1NDIx/NjhkMmI0YTY0YTk3/ZjlfcGluay1jYW5k/eS1ob3VzZS5qcGc.jpg",
-   "why": "This unusual regional attraction highlights quirky geographic adaptations and whimsical human engineering in unexpected corners of the world.",
-   "dept": "from the artificial-snowfall dept.",
-   "summary": "A hillside farm located within the pine forests of Da Lat, Vietnam, has expanded its animal sanctuary to include an artificial winter landscape featuring frosted stone-roofed cottages. Known originally as a venue for meeting dogs and exotic animals, the location creates a snowy holiday atmosphere despite its tropical highland climate."
-  },
-  {
-   "id": "6e06d153cb7f",
-   "feed": "kk",
-   "title": "NASA Astronomy Picture of the Day Captures the Wings of the Seagull Nebula",
-   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-   "date": "2026-12-14T06:27:11+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Seagull_Wan_4718.jpg",
-   "why": "A wonderful look at Sh2-296, a striking star-forming region where expanding shockwaves carve through cosmic gas clouds.",
-   "dept": "from the interstellar-poultry dept.",
-   "summary": "NASA's latest Astronomy Picture of the Day highlights the double-winged structure of the Seagull Nebula, illustrating an active stellar nursery powered by gas-wall collisions."
-  },
-  {
-   "id": "383f79e4d58b",
-   "feed": "kk",
-   "title": "OpenSCAD Generates a Fully Parametric Printable Cat Palace",
-   "link": "https://hackaday.com/2026/12/13/openscad-generates-a-printable-pet-palace/",
-   "date": "2026-12-14T06:26:11+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/scadcat_feat.jpg",
-   "why": "Demonstrates the power of code-driven 3D modeling for practical physical assemblies that scale automatically to cushion dimensions.",
-   "dept": "from the parametric-feline-housing dept.",
-   "summary": "Using OpenSCAD, a maker designed a parametric cat cottage that automatically adjusts its dimensions to fit any cushion and splits itself into printable pieces."
-  },
-  {
-   "id": "75a10f51ea43",
-   "feed": "kk",
-   "title": "Radio Direction Finding Achieved with RTL-SDR and GPS Timing",
-   "link": "https://hackaday.com/2026/12/13/radio-direction-finding-with-rtl-sdr-and-gps-timing/",
-   "date": "2026-12-14T06:25:11+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/DART_internal.png",
-   "why": "A clever hardware hack solving the demanding microsecond timing requirements of time-delay-of-arrival direction finding using inexpensive GPS modules.",
-   "dept": "from the precision-pulse-per-second dept.",
-   "summary": "By resistively combining a GPS pulse-per-second signal with an incoming radio frequency, a developer achieved accurate radio direction finding on an inexpensive RTL-SDR receiver."
   }
  ]
 }
