@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T14:01:42+00:00",
+ "generated": "2026-12-25T19:54:55+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,71 @@
    "summary": "Molly Templeton's weekly column of things to watch and read marks 25 years of The Fellowship of the Ring. It also makes a case for revisiting Children of Men, and takes a moment to appreciate the winter solstice and the slow return of daylight."
   },
   {
+   "id": "d0acf6f491b8",
+   "feed": "kk",
+   "title": "Experimental Demonstration of Electron-Photon Entanglement in Transmission Electron Microscopy",
+   "link": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+   "date": "2026-12-25T15:44:08+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaGFja2FkYXkuY29tXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIwXC8wN1wvaGFja2FkYXktbG9nby13aXRoLXRleHQtb3BlbmdyYXBoLWRlZmF1bHQtaW1hZ2UuanBnIiwidHh0IjoiSGFja2FkYXkiLCJ0ZW1wbGF0ZSI6ImhpZ2h3YXkiLCJmb250IjoiIiwiYmxvZ19pZCI6MTU2NjcwMTc3fQ.kVPxWrsIQyGdD1cPoxYvzP1mD56qtpkNpW1nAFiZiIgMQ",
+   "why": "Researchers have demonstrated electron-photon entanglement, a breakthrough that could bypass shot noise limitations in transmission electron microscopy by letting photons interact with the sample while electrons form the image. This clever physics experiment bridges distinct imaging worlds and opens exciting new doors for high-resolution analysis.",
+   "dept": "from the -quantum-entanglement-is-wild dept.",
+   "summary": "Physicists have experimentally demonstrated electron-photon entanglement, paving the way for advanced transmission electron microscopy. By utilizing entangled pairs, the technique aims to circumvent Poisson noise limitations that traditionally degrade image quality when studying fragile samples."
+  },
+  {
+   "id": "1e81c568772e",
+   "feed": "kk",
+   "title": "Star Forming Region Sharpless 2-106 Captured as Celestial Snow Angel by NASA Hubble",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "date": "2026-12-25T15:43:08+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&h=627&fit=clip",
+   "why": "This stunning view of the star-forming region Sharpless 2-106 combines visible light data from the Hubble Space Telescope and the Subaru Telescope. It offers a beautiful astronomical look at how stellar winds carve out distinct nebular wings.",
+   "dept": "from the -keep-looking-up dept.",
+   "summary": "A newly featured image highlights Sharpless 2-106, a star-forming region often called the Celestial Snow Angel. Captured by Hubble and the Subaru Telescope, the cosmic scene reveals glowing gas and dust shaped by a massive central star."
+  },
+  {
+   "id": "fce2bc6131ad",
+   "feed": "kk",
+   "title": "MASS Music Assistant Shelf Selector Brings Skeuomorphic Physical Media Back to Digital Libraries",
+   "link": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+   "date": "2026-12-25T15:42:08+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/mass_feat.jpg",
+   "why": "A clever hardware and software frontend gives digitized music collections a physical feel by presenting albums as virtual CDs sitting on a shelf. It bridges modern streaming services with retro home automation design in a delightful way.",
+   "dept": "from the -somebody-tell-the-compact-discs dept.",
+   "summary": "The MASS Music Assistant Shelf Selector provides a tactile, skeuomorphic interface for home automation music systems. It renders digital albums as physical CDs on a shelf and playlists as mixtapes, letting users browse their collections with retro flair."
+  },
+  {
+   "id": "cbe150e88cbd",
+   "feed": "kk",
+   "title": "Extracting Time Signals from Over-the-Air Digital TV Broadcasts for NTP Servers",
+   "link": "https://hackaday.com/2026/12/24/extracting-time-from-broadcast-tv/",
+   "date": "2026-12-25T15:41:08+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/tv-wall-featured.jpg",
+   "why": "Using over-the-air ATSC digital television broadcasts as a redundant time source for local Network Time Protocol servers is a fantastic engineering hack. It highlights ingenious ways to leverage legacy broadcast infrastructure for high-precision timekeeping.",
+   "dept": "from the -time-from-the-aether dept.",
+   "summary": "A developer has built a proof of concept and implementation to extract GPS-derived time stamps from over-the-air ATSC digital television broadcasts. The system pipes the extracted System Time Table information into a local Network Time Protocol server as an alternative time sync."
+  },
+  {
+   "id": "348c2c3a88d2",
+   "feed": "kk",
+   "title": "Modding a Clamshell Apple iBook G3 with a Modern Display Upgrade",
+   "link": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+   "date": "2026-12-25T15:40:08+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/ibook-xga-main.png",
+   "why": "Upgrading the display on a non-Firewire clamshell iBook G3 shows impressive retrocomputing dedication and reverse-engineering skill. It demonstrates how enthusiasts keep distinctive vintage hardware functional and relevant.",
+   "dept": "from the -retro-mac-tinkering dept.",
+   "summary": "An enthusiast has successfully upgraded the display of an older clamshell iBook G3 lacking Firewire ports. The project required navigating hardware limitations and reverse-engineering display drivers to replace the original 800x600 screen with a modern panel."
+  },
+  {
    "id": "badbb192eef7",
    "feed": "kk",
    "title": "C-Portify Custom PCB Retrofits USB-B Ports to USB-C",
@@ -3069,71 +3134,6 @@
    "why": "Substantive international initiatives to protect critical infrastructure against geomagnetic storms and solar flares are vital as reliance on satellite and power networks grows. This roadmap emphasizes operational preparedness and technical resilience rather than sensationalized forecasts.",
    "dept": "from the somebody-tell-the-satellites dept.",
    "summary": "Global experts and research organizations have published a comprehensive roadmap detailing strategies to improve resilience against severe space weather events. The guidelines focus on protecting critical ground and orbital infrastructure from the impacts of solar storms and geomagnetic disturbances."
-  },
-  {
-   "id": "16681aa8adcb",
-   "feed": "kk",
-   "title": "Maker Builds Industrial USB Rotary Knob Using Raspberry Pi Pico 2",
-   "link": "https://hackaday.com/2026/12/17/useful-usb-knob-built-in-old-industrial-housing/",
-   "date": "2026-12-18T01:58:37+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Noodstop-wordt-Music-Controller-met-hidden-features-15-1536x1152-1-e1797481055340.jpeg",
-   "why": "A clever hardware hacking project that turns a surplus industrial component into a fully functional USB HID input device. It showcases creative microcontroller programming and practical workshop ingenuity.",
-   "dept": "from the turn-it-up dept.",
-   "summary": "A developer has constructed a custom USB input device using a Raspberry Pi Pico 2 and an industrial emergency stop button housing. Programmed as a USB HID device, the rotary encoder and buttons handle volume control, text shortcuts, and copy-paste commands with industrial flair."
-  },
-  {
-   "id": "890f7bbef302",
-   "feed": "kk",
-   "title": "Heroes of Might and Magic II Ported to ZX Evolution FPGA Computer",
-   "link": "https://hackaday.com/2026/12/17/heroes-of-might-and-magic-ii-ported-to-the-zx-evolution/",
-   "date": "2026-12-18T01:57:37+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/hmm2-loading-e1797485420145.jpg",
-   "why": "Porting a classic 1996 strategy game engine to modern FPGA-based retro hardware demonstrates impressive systems-level engineering. It bridges historical software preservation with contemporary maker hardware like the ESP32 and Tang Nano FPGAs.",
-   "dept": "from the retro-computing-alchemy dept.",
-   "summary": "Developer Andrew Lazarev has successfully ported the fheroes2 game engine to run natively on the ZX Evolution, an FPGA-based ZX Spectrum clone equipped with modern coprocessors. The port successfully runs all 144 maps at roughly 30 frames per second using a Z80 loader and an ESP32-backed video core."
-  },
-  {
-   "id": "177425d220bf",
-   "feed": "kk",
-   "title": "Riverside Typewriter Shop Restores Vintage Manual Writing Machines",
-   "link": "https://www.atlasobscura.com/places/typewriter-muse",
-   "date": "2026-12-18T01:56:37+00:00",
-   "category": "Curious Discoveries",
-   "source": "atlasobscura.com",
-   "image": "https://img.atlasobscura.com/wfEd5KP2yxCTVUkyecF8fEghK2OzE9VN6VYqD7Li4lE/rs:fill:300:200:1/g:ce/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy8wZTIx/OWYxMC0wNDk2LTQz/MjQtYWQ1NC0yNTU2/YzI2NmUwMWM3NmZi/NzU1M2NkOGYzMmI2/ZmFfMjAyNjExMjJf/MTEyMzUyLmpwZw.jpg",
-   "why": "A delightful look at specialized physical craftsmanship and the preservation of mechanical technology in an increasingly digital world. It highlights a dedicated workshop keeping vintage writing instruments alive through hands-on repair.",
-   "dept": "from the mechanical-renaissance dept.",
-   "summary": "Founded following a family promise, a Riverside workshop called Typewriter Muse is dedicated to reconditioning and repairing manual typewriters. The space serves as both a repair bench for intricate mechanical parts and a showroom for fully functional vintage writing machines."
-  },
-  {
-   "id": "12f395a03496",
-   "feed": "kk",
-   "title": "Academy of Motion Picture Arts and Sciences Announces 99th Oscars Shortlists",
-   "link": "https://file770.com/99th-oscars-shortlists-announced-for-12-award-categories/",
-   "date": "2026-12-18T01:55:37+00:00",
-   "category": "Science Fiction",
-   "source": "file770.com",
-   "image": "",
-   "why": "A concise industry update covering the official category shortlists for the upcoming Academy Awards across several technical and cinematic disciplines.",
-   "dept": "from the award-season-shuffle dept.",
-   "summary": "The Academy of Motion Picture Arts and Sciences has officially announced the preliminary award shortlists across twelve categories for the 99th Academy Awards, including animated short films, cinematography, and visual effects contenders."
-  },
-  {
-   "id": "d3a5446d7884",
-   "feed": "kk",
-   "title": "Geiger-Müller Counter Provides True Randomness via Nuclear Decay",
-   "link": "https://hackaday.com/2026/12/17/random-bits-from-nuclear-decay-made-publicly-available/",
-   "date": "2026-12-17T19:19:22+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-155212-e1797483158592.png",
-   "why": "A maker in France has built an open system utilizing an Arduino Uno R4 WiFi and a Geiger-Müller counter to stream true random numbers generated from ambient background radiation and cosmic rays. It is a fantastic hardware project that offers a tangible alternative to pseudo-random number generators.",
-   "dept": "from the true-entropy-at-last dept.",
-   "summary": "An open-source website built in France serves up live random data derived from ambient nuclear decay, X-rays, and cosmic rays captured by a Geiger-Müller counter hooked to an Arduino. The system timestamps each radioactive decay and corrects for oscillator drift to stream raw entropy online."
   }
  ]
 }
