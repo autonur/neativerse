@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:17:16+00:00",
+ "generated": "2026-12-26T18:54:38+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,84 @@
    "summary": "On Starship's latest flight SpaceX again caught the Super Heavy first stage with the arms of its launch tower. The company treats this as the first step towards recovering both the booster and the Starship upper stage from a single launch, something it has not yet pulled off."
   },
   {
+   "id": "c28826794372",
+   "feed": "kk",
+   "title": "Browser-Based Nuclear Blast and Fallout Simulator Fits in Just 2.4 MB",
+   "link": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
+   "date": "2026-12-26T13:28:25+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-at-11-21-45-We-Are-All-Screwed-–-Nuclear-Fallout-Catastrophe-Simulator.png",
+   "why": "Building a local-running catastrophe simulator that weighs in at a mere 2.4 MB plus wind data is an impressive feat of web and performance engineering. It demonstrates how modern browser capabilities can handle complex geographic and mathematical calculations right on client hardware.",
+   "dept": "from the what-could-possibly-go-wrong dept.",
+   "summary": "A developer has managed to squeeze a local-running browser catastrophe simulator called WeAreAllScrewed into 2.4 megabytes, fetching live winds to calculate local fallout and blast damage. The app lets users test nuclear weapon scenarios directly in-browser with complete privacy, though strategic exchange simulations remain limited by mobile UI constraints."
+  },
+  {
+   "id": "431d10d58504",
+   "feed": "kk",
+   "title": "ESP8266 and ESP32 Microcontrollers Run DNS Ad-Blocker via 40-Bit Hashes",
+   "link": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+   "date": "2026-12-26T13:27:25+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/04/esp8266-featured.jpg",
+   "why": "This is a clever exercise in constrained memory optimization, turning tiny microcontrollers into network-level ad blockers. Using 40-bit hashes and binary searches instead of raw URL strings is a brilliant hack for embedded systems.",
+   "dept": "from the every-byte-counts dept.",
+   "summary": "By storing block-lists as sorted 40-bit hashes on flash memory instead of bulky URL strings, a developer made a Pi-hole style DNS ad-blocker run smoothly on inexpensive ESP8266 and ESP32 chips. The setup packs 140,000 domains into less than a megabyte of flash while keeping RAM usage around 50 kilobytes."
+  },
+  {
+   "id": "ef19daa37273",
+   "feed": "kk",
+   "title": "San Diego Faces $16.6 Million in Damages Following Atmospheric River Floods",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMFJDOXRscS1fVGJVR0xEdW9iSjBuMDhQUDhZdFRHdWFVRmNWc01hRzdEd1RmNjR0b3p2R1VqUnJuSG9lQkxzVVNaX08wZlpLbDVvNlZZeVJzaTFXVmNXN2dWalg1YXZZZU9JaDlWS2l2LUo5U01DNk9ITGYyNmtjODlvOVYzclVkMlFnRFJhOHZsb0pvdzNwTlN1a1NhVktuZ3RQc0JQelBvbVBYUUxLMk15S2IweENwRUtrMnN3QjhjXzNnOXh2NU5ianN5bDVwb0ZCdjRnbFJIZVc4Zy1UWDBoSQ?oc=5",
+   "date": "2026-12-26T13:26:25+00:00",
+   "category": "Weather & Meteorology",
+   "source": "news.google.com",
+   "image": "",
+   "why": "Atmospheric rivers are fascinating and destructive meteorological phenomena that bring massive amounts of moisture inland. This report highlights the real-world operational and financial impacts of extreme hydrological events on major West Coast cities.",
+   "dept": "from the atmospheric-firehose dept.",
+   "summary": "San Diego has sustained roughly $16.6 million in infrastructure and property damage after a powerful atmospheric river swept across the region, triggering severe street flooding. Local officials are currently assessing the aftermath as cleanup and repairs begin across the affected areas."
+  },
+  {
+   "id": "78f101a946c2",
+   "feed": "kk",
+   "title": "NASA Shares Image of Christmas Celebrations Aboard the International Space Station",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "date": "2026-12-26T13:25:25+00:00",
+   "category": "Astronomy and Space",
+   "source": "nasa.gov",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg?w=960",
+   "why": "Humanity in low Earth orbit provides a unique perspective on cultural milestones and spaceflight operations. Sharing these moments reminds us of the human element behind long-duration orbital missions.",
+   "dept": "from the orbit-with-boughs-of-holly dept.",
+   "summary": "NASA astronaut Anil Menon shared photographs from the International Space Station capturing holiday celebrations in low Earth orbit. Crews aboard the orbiting laboratory maintain traditions while circling the planet every 90 minutes through various international holidays."
+  },
+  {
+   "id": "ddc208a09a1f",
+   "feed": "kk",
+   "title": "Astronomy Picture of the Day Features Jean-François Millet's Starry Night",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+   "date": "2026-12-26T13:24:25+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&h=1542&fit=clip",
+   "why": "Blending historical fine art with professional astronomical interpretation offers a delightful look at how night skies were observed and captured in the 19th century. It connects art history with the unchanging wonders of constellations and meteors.",
+   "dept": "from the celestial-canvas dept.",
+   "summary": "NASA's Astronomy Picture of the Day highlights an 1850 nocturnal oil painting by French artist Jean-François Millet. The artwork depicts a dramatic dark night sky featuring shooting stars and the bright star Sirius in the constellation Canis Major."
+  },
+  {
+   "id": "c7d27ab8bd82",
+   "feed": "kk",
+   "title": "National Weather Service Rates Texas Tornado EF3 With 140 mph Winds",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ0ZTc01XbkpUQVRFLXk4QmYxaTVCbnhhT1RfZWhoMU9xbTFsMVhPa0hiMEE4R3UwVXRFWE9JNHRYZmlsZEJZc0htajgtSUpOeVZVN3ZuZU5Sazl3LUNxYlZoNGNxQjhmT2gzUkpzMmhPX21kMkpjelNPYUVSOUF3V0JZVzRtT01lZTNZR0YxUzNzcUlMZUZkT0dtRy1YUC1OYXRucHR4UHhPdEFLZWY2ZkdEQml6MXE2VGZ5aE1vR1RjZklHMDRQYjZ5VmRjZDNscy1qeW9YSnphUQ?oc=5",
+   "date": "2026-12-26T13:23:25+00:00",
+   "category": "Weather & Meteorology",
+   "source": "news.google.com",
+   "image": "",
+   "why": "Accurate meteorological post-storm analysis is critical for understanding tornado dynamics and structural safety standards. This confirmation provides vital meteorological context for the severe weather outbreak.",
+   "dept": "from the radar-and-rebuilding dept.",
+   "summary": "Following a destructive severe weather outbreak, meteorologists have rated the tornado that struck the Evadale and Buna areas in Jasper County, Texas, as an EF3 with peak winds of 140 mph. Communities in Texas and Louisiana are continuing recovery efforts and managing incoming relief donations."
+  },
+  {
    "id": "0c5a97a2baa7",
    "feed": "kk",
    "title": "Hackaday Details Custom Six-Color E-Ink Christmas Bauble Powered by ESP32-C6-Mini",
@@ -3056,84 +3134,6 @@
    "why": "Evaluations of modern smart telescopes offer practical insights into how amateur observing technology is evolving. Testing equipment capabilities in real backyard conditions helps astronomers understand current hardware limitations and strengths.",
    "dept": "from the pocket-sized-nebula-hunter dept.",
    "summary": "An in-depth field test of the Dwarflab Draco smart telescope explores its performance on faint galaxies, nebulae, and planetary targets without requiring complex manual polar alignment."
-  },
-  {
-   "id": "34cedef50c14",
-   "feed": "kk",
-   "title": "University of Warsaw Researchers Propose Tiny Telescope Arrays for Deep-Space Lasers",
-   "link": "https://www.universetoday.com/articles/swapping-giant-telescopes-for-tiny-arrays-could-supercharge-deep-space-lasers",
-   "date": "2026-12-18T19:37:32+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/Screenshot_2026-12-18_093645_20261218_143757.png",
-   "why": "Deep-space communication relies heavily on massive radio dishes that are reliable but slow. Researchers in Poland have proposed replacing single giant telescopes with distributed tiny arrays to make optical laser links viable over astronomical distances.",
-   "dept": "from the somebody-tell-the-satellites dept.",
-   "summary": "Communicating with probes across multiple astronomical units requires high bandwidth, making optical lasers an attractive alternative to radio. However, laser signals weaken drastically over vast distances. A research group in Poland proposes substituting single giant ground telescopes with arrays of tiny optical receivers to boost deep-space link speeds."
-  },
-  {
-   "id": "82a5020924e0",
-   "feed": "kk",
-   "title": "Developer Teaches Simulated Robot Line-Following Using Reinforcement Learning in the United States",
-   "link": "https://hackaday.com/2026/12/18/line-follower-uses-reinforcement-learning/",
-   "date": "2026-12-18T19:36:32+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/My-Robot-Can-See-Only-ONE-Dot.-Can-It-Still-Drive_-_-Reinforcement-Learning-10-7-screenshot.png",
-   "why": "Line-following robots are a staple hobbyist project, but applying reinforcement learning introduces fascinating algorithmic challenges. This simulation project demonstrates how adding memory helps agents navigate tricky 90-degree corners.",
-   "dept": "from the artificial-neural-detour dept.",
-   "summary": "A developer created a simulated line-following environment using a Soft-Actor Critic reinforcement learning algorithm. While the agent initially struggled with sharp 90-degree corners, providing the system with access to past states alongside current sensor data successfully resolved the navigation hurdles."
-  },
-  {
-   "id": "c20d14bcbe01",
-   "feed": "kk",
-   "title": "APOD Features Geminid Meteors Streaking Over MAGIC Telescopes in Spain",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-   "date": "2026-12-18T19:35:32+00:00",
-   "category": "Astrophotography",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GeminidsMagic2_Rosadzinski_6000.jpg",
-   "why": "Astrophotography paired with large scientific instruments always makes for a striking image. This Astronomy Picture of the Day captures the annual Geminid meteor shower against the backdrop of the MAGIC gamma-ray telescopes.",
-   "dept": "from the rock-star-photography dept.",
-   "summary": "The NASA Astronomy Picture of the Day highlights a capture by photographer Marcin Rosadziński showing Geminid meteors streaking across the night sky above the MAGIC telescopes in Spain. The annual meteor shower stems from dust grains shed by asteroid 3200 Phaethon as it orbits the Sun."
-  },
-  {
-   "id": "eefac8f6dbf1",
-   "feed": "kk",
-   "title": "NASA James Webb Space Telescope Detects Some of the First Stars in Galaxy Hebe",
-   "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-   "date": "2026-12-18T19:34:32+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&h=620&fit=clip",
-   "why": "JWST continues to push the boundaries of cosmic archaeology by peering deeper into the early universe. This finding confirms the presence of pristine stellar populations within just a few hundred million years of the Big Bang.",
-   "dept": "from the look-deeper-still dept.",
-   "summary": "Data from the James Webb Space Telescope reveals that the galaxy Hebe existed roughly 440 million years after the Big Bang. New spectroscopic analysis shows that Hebe's halo contains some of the earliest generation of stars to form in the history of the universe."
-  },
-  {
-   "id": "e0e5e4982828",
-   "feed": "kk",
-   "title": "Australian Homeowner Builds Automated Bushfire Defense System Using Arduino",
-   "link": "https://hackaday.com/2026/12/17/an-automated-wildfire-defense-system/",
-   "date": "2026-12-18T19:33:32+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/armacb_image20_147cbb-e1797482744474.jpg",
-   "why": "Engineering robust automation for extreme disaster scenarios requires planning for total infrastructure collapse. This custom setup in rural Australia demonstrates localized resilience using independent water tanks and diesel pumps.",
-   "dept": "from the what-could-possibly-go-wrong dept.",
-   "summary": "A rural Australian homeowner designed an automated bushfire defense system called ARMAC to protect property after evacuation. Operating under a pessimistic threat model where mains power, water, and communications fail, the setup relies on a buried pipe network, a diesel fire pump, and an Arduino microcontroller to activate sprinklers."
-  },
-  {
-   "id": "8ac84d6cff18",
-   "feed": "kk",
-   "title": "NASA ESCAPADE Spacecraft Captures Visible-Light Image of Earth En Route to Mars",
-   "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-   "date": "2026-12-18T19:32:32+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&h=1998&fit=clip",
-   "why": "Interplanetary missions often capture unique perspective shots of our home planet during transit phases. This image provides a calibration benchmark for upcoming plasma and magnetosphere studies at Mars.",
-   "dept": "from the pale-blue-dot dept.",
-   "summary": "A camera system aboard the Gold spacecraft—part of NASA's twin ESCAPADE Mars mission—captured a visible-light image of Earth from about 38,500 miles away. The spacecraft are journeying toward the Red Planet to study how solar wind interacts with its hybrid magnetosphere."
   }
  ]
 }
