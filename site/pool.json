@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:28:34+00:00",
+ "generated": "2026-12-27T18:54:32+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,45 @@
    "summary": "Universe Today's yearly roundup looks ahead to the notable sky events of 2027 worldwide: eclipses, close planetary groupings, lunar occultations and the year's meteor showers. It also notes the wild cards, such as solar activity and the chance of an unexpected bright comet."
   },
   {
+   "id": "34e4e7cf4365",
+   "feed": "kk",
+   "title": "Geminid Meteors Shower Across the Night Sky Above China's Mangyu Waterfall",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+   "date": "2026-12-27T14:49:36+00:00",
+   "category": "Astrophotography",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg",
+   "why": "A stunning wide-field composite captures over a hundred Geminid meteors streaming past the constellation Gemini against the backdrop of the Mangyu Waterfall. It highlights skilled long-exposure astrophotography combined with natural scenery.",
+   "dept": "from the celestial-fireworks dept.",
+   "summary": "Photographer Luo Hongyang captured over a hundred meteors from the annual Geminid meteor shower in successively added exposures over the night of December 14 and 15, illuminating the sky above the Mangyu Waterfall in Yunnan."
+  },
+  {
+   "id": "cae3575f72b5",
+   "feed": "kk",
+   "title": "New Superconducting Magnet Design Promises Fuel-Free Satellite Attitude Control",
+   "link": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+   "date": "2026-12-27T14:48:36+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg",
+   "why": "A novel twist on magnetic torquers uses superconducting wires cooled by a miniature Stirling cryocooler to rotate satellites without propellant or heavy equipment. This is a fascinating engineering solution for orbital orientation and station-keeping.",
+   "dept": "from the somebody-tell-the-satellites dept.",
+   "summary": "Zenno Astronautics has developed the Almighty Magnet, a compact superconducting orbital testbed designed to push against Earth's magnetic field. Carried on Portal Space Systems' Starburst-1, it aims to replace traditional reaction wheel systems and thrusters without consuming propellants."
+  },
+  {
+   "id": "330901f3238a",
+   "feed": "kk",
+   "title": "Hardware Hacker Repurposes E-Cigarette Board Into Fully Functional Digital Metronome",
+   "link": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
+   "date": "2026-12-27T14:47:36+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-25-222130.jpg",
+   "why": "An ingenious hardware recycling project demonstrates how discarded consumer electronics can be given a second life with a custom microcontroller firmware. It's a great example of embedded systems tinkering using ARM Cortex-M0+ hardware.",
+   "dept": "from the vape-to-vamp-tempo dept.",
+   "summary": "Hardware hacker fernangus repurposed a discarded vape's PUYA ARM Cortex-M0+ microcontroller, display, battery, and USB-C charger into a pocket-sized digital metronome. By flashing custom firmware via a Raspberry Pi Pico and adding a rotary encoder and magnetic buzzer, the build supports custom tempos from 30 to 199 bpm and time signatures."
+  },
+  {
    "id": "acdc2ddee0fa",
    "feed": "kk",
    "title": "Researchers Find Methanimine Molecule High in Titan's Atmosphere",
@@ -3095,45 +3134,6 @@
    "why": "Porting a modern open-source game engine to 2006-era console hardware requires clever resource management and a deep understanding of graphics pipelines. Projects like this demonstrate the flexibility of engines like Godot when targeting constrained PowerPC architectures.",
    "dept": "from the retro-console-hacking dept.",
    "summary": "The WiiDot project brings the Godot game engine to the PowerPC-based Nintendo Wii in an alpha release supporting GDScript. Early tests show the engine can render up to 100,000 triangles at around 18 frames per second within the console's historical hardware limits."
-  },
-  {
-   "id": "4f095913d54b",
-   "feed": "kk",
-   "title": "Researchers Propose Pyramid-Shaped Habitats for Future Lunar Bases",
-   "link": "https://www.universetoday.com/articles/future-moon-bases-could-look-like-ancient-pyramids",
-   "date": "2026-12-19T19:46:34+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/Artistic_depiction_of_a_NASA_lunar_base_1_20261218_165558.jpg",
-   "why": "Transporting building materials from Earth is a massive bottleneck for deep space exploration, making in-situ resource utilization essential. Evaluating geometric designs like pyramids for lunar structures provides a practical engineering perspective on future off-world colonization.",
-   "dept": "from the space-architecture dept.",
-   "summary": "A new preprint paper suggests that building lunar habitats in the shape of pyramids using local resources could solve the high costs of shipping prefabricated structures from Earth. This approach leverages in-situ resource utilization to establish durable shelters on the Moon."
-  },
-  {
-   "id": "0a17ceae8f3e",
-   "feed": "kk",
-   "title": "Rocket Lab to Launch NASA Cryogenic Propellant Test Payload from New Zealand",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "date": "2026-12-19T19:45:34+00:00",
-   "category": "Astronomy and Space",
-   "source": "nasa.gov",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/f-c6767.jpg?w=2048",
-   "why": "Managing super-cold propellants in microgravity is one of the key engineering hurdles for long-duration deep space missions. Testing these fluid management technologies in low Earth orbit provides essential data for future spacecraft design.",
-   "dept": "from the boil-off-busting dept.",
-   "summary": "An upcoming Rocket Lab launch from New Zealand will carry a NASA-supported payload designed to test cryogenic fluid management technologies in microgravity. The Liquid Oxygen Flight Demonstration mission will study how liquid oxygen behaves in orbit over a nine-month period."
-  },
-  {
-   "id": "4439bf86886e",
-   "feed": "kk",
-   "title": "Astronomers Analyze Past Galactic Collisions with the Milky Way",
-   "link": "https://www.universetoday.com/articles/heres-what-happened-the-last-time-a-massive-galaxy-collided-with-the-milky-way",
-   "date": "2026-12-19T13:35:28+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/firework_PR_option2_full_20261218_202423.png",
-   "why": "Understanding the history of galactic mergers helps astronomers piece together how spiral galaxies evolve over billions of years.",
-   "dept": "from the cosmic- fender-bender dept.",
-   "summary": "While the eventual collision between the Andromeda Galaxy and the Milky Way is a classic source of cosmic dread, researchers are learning new details about earlier galactic impacts. A recent study examines what happened the last time a massive galaxy collided with our home galaxy, offering insight into our cosmic history."
   }
  ]
 }
