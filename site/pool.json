@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T12:41:14+00:00",
+ "generated": "2026-12-29T21:15:13+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,71 @@
    "summary": "Audubon describes how automated sound recorders, left unattended in the field for months, are paired with AI models that identify species from their calls across a network of Conserva Aves reserves. Human experts still check and interpret the results, and together they give conservationists a far fuller picture of which birds are present."
   },
   {
+   "id": "211d0faf21ed",
+   "feed": "kk",
+   "title": "Detecting Cosmic Muons on a Christmas Tree Ornament With Silicon Photomultipliers",
+   "link": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+   "date": "2026-12-29T20:11:22+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/muon_bell.jpg",
+   "why": "Building a functional cosmic ray detector that rings a bell whenever a muon passes through a stacked scintillator setup is an incredible holiday hardware project. It combines particle physics principles with clever custom circuit design and silicon photomultipliers.",
+   "dept": "from the particle-detection-meets-holiday-cheer dept.",
+   "summary": "A hardware hacker designed a Christmas tree ornament that rings a bell whenever a cosmic ray muon passes through dual stacked plastic scintillators. The faint flashes of light are captured by onsemi silicon photomultipliers on a custom circuit board, offering a tangible way to detect invisible ionizing radiation."
+  },
+  {
+   "id": "f9cc8cee9850",
+   "feed": "kk",
+   "title": "Running Windows 98 Natively on Apple Silicon Macs Without Virtual Machines",
+   "link": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+   "date": "2026-12-29T20:10:22+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/neo98-windows98-on-arm-feat.jpg",
+   "why": "Running legacy operating systems natively on modern ARM hardware by replacing underlying architectural dependencies is a masterclass in software engineering and emulation design.",
+   "dept": "from the magic-trick-without-a-tablecloth dept.",
+   "summary": "A developer successfully brought Windows 98 to Apple Silicon hardware not through virtualization, but by stripping out DOS and low-level DLLs and replacing them with custom translation layers that pass API calls directly to macOS."
+  },
+  {
+   "id": "3353e1436ed4",
+   "feed": "kk",
+   "title": "James Webb Space Telescope Captures Detailed View of Uranus and Its Rings",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+   "date": "2026-12-29T20:09:22+00:00",
+   "category": "Astronomy and Space",
+   "source": "science.nasa.gov",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&h=925&fit=clip",
+   "why": "New imagery from the James Webb Space Telescope provides astronomers with exceptionally clear views of Uranus, its complex ring system, and its surrounding moons.",
+   "dept": "from the curiosity-never-sleeps dept.",
+   "summary": "A new image captured by the James Webb Space Telescope showcases the ice giant Uranus surrounded by its distinct ring system and several of its moons, highlighting the telescope's infrared observational power."
+  },
+  {
+   "id": "45dbed2fe3b1",
+   "feed": "kk",
+   "title": "Measuring 20-Nanometer Displacements Using a Custom Opto-Interrupter Sensor",
+   "link": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+   "date": "2026-12-29T20:08:22+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/displacement_sensor.png",
+   "why": "Achieving extreme precision with homemade sensors requires meticulous engineering and error compensation. This project provides a great look at tackling thermal drift and mechanical creep.",
+   "dept": "from the sub-micron-shaking dept.",
+   "summary": "A builder designed a high-precision displacement sensor using 3D-printed flexures and an opto-interrupter, achieving a remarkable 20-nanometer noise floor by actively compensating for thermal expansion and component creep."
+  },
+  {
+   "id": "35cb2618b239",
+   "feed": "kk",
+   "title": "Astronomers Double the Number of Known Transiting Exocomet Systems Using TESS Data",
+   "link": "https://www.universetoday.com/articles/astronomers-just-doubled-the-number-of-known-transiting-exocomet-systems",
+   "date": "2026-12-29T20:07:22+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/comet_family_20261229_042758.jpg",
+   "why": "Detecting small bodies like comets around distant stars is exceptionally difficult. This research successfully doubles the catalog of known transiting exocomet systems, expanding our understanding of planetary systems.",
+   "dept": "from the finding-comets-around-other-suns dept.",
+   "summary": "Analyzing data from the Transiting Exoplanet Survey Satellite, astronomers have doubled the number of known transiting exocomet systems, providing fresh insight into the distribution of small bodies in other star systems."
+  },
+  {
    "id": "aca3a2c55d34",
    "feed": "kk",
    "title": "Liberating Distance Measurement on the ESP32-C3 in Germany",
@@ -3069,71 +3134,6 @@
    "why": "Connecting orbital mechanics with observable seasonal changes makes for an engaging astronomical summary without clickbait.",
    "dept": "from the curiosity-never-sleeps dept.",
    "summary": "December's full Moon arrives just after the winter solstice as part of a triple cycle of perigee-approaching lunar events. Because the Moon reaches its closest orbital point to Earth right around the solstice, northern hemisphere observers enjoy a high-riding Yule Moon throughout the long winter night."
-  },
-  {
-   "id": "5d7a799df2ef",
-   "feed": "kk",
-   "title": "Asteroid Bennu Sample Delivers Missing Components for ATP Synthesis",
-   "link": "https://www.universetoday.com/articles/asteroid-bennu-delivered-the-missing-pieces-of-lifes-energy-molecule",
-   "date": "2026-12-21T17:55:42+00:00",
-   "category": "Astronomy and Space",
-   "source": "universetoday.com",
-   "image": "https://www.universetoday.com/article_images/ATP-on-Bennu.jpg_20261221_164723.webp",
-   "why": "Analysis of returned material from asteroid Bennu continues to yield remarkable astrobiological discoveries. Researchers have identified chemical precursors that complete the puzzle for synthesizing adenosine triphosphate, offering further clues about how life's energy molecules could have originated from extraterrestrial sources.",
-   "dept": "from the curiosity-never-sleeps dept.",
-   "summary": "Recent findings from asteroid Bennu sample analysis reveal both phosphoesters and chemical components key to making adenosine triphosphate, adding to our understanding of prebiotic chemistry."
-  },
-  {
-   "id": "45351aa2c024",
-   "feed": "kk",
-   "title": "NASA Hubble Data Confirms Differentiated Interior in Dwarf Planet Haumea",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "date": "2026-12-21T17:54:42+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-   "why": "Decades of observations from the Hubble Space Telescope have finally allowed astronomers to probe beneath the icy exterior of the egg-shaped dwarf planet Haumea. The findings confirm that its interior is differentiated, featuring a distinct rocky core beneath a thick mantle.",
-   "dept": "from the curiosity-never-sleeps dept.",
-   "summary": "Combining 20 years of Hubble data, astronomers have confirmed that the unusual egg-shaped dwarf planet Haumea possesses a differentiated interior with a heavy rocky core."
-  },
-  {
-   "id": "05e0322a5799",
-   "feed": "kk",
-   "title": "Vintage Macintosh Classic Survives Two Years on Canadian Roof",
-   "link": "https://hackaday.com/2026/12/20/mac-classic-spends-two-years-on-a-hot-canadian-roof/",
-   "date": "2026-12-21T17:53:42+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/toasty-feat.jpg",
-   "why": "Hardware durability tests rarely span multiple years of extreme weather exposure in the harsh Canadian climate. Putting a vintage Macintosh Classic through brutal summers and sub-zero winters provides an entertaining look at early computing resilience.",
-   "dept": "from the curiosity-never-sleeps dept.",
-   "summary": "A retro computing enthusiast left a Mac Classic exposed to two years of Canadian weather extremes, only to find it successfully booted up after a thorough bench cleanup."
-  },
-  {
-   "id": "aa054db0243a",
-   "feed": "kk",
-   "title": "Reevaluating Food Safety and Bacterial Risks in 3D Printed Objects",
-   "link": "https://hackaday.com/2026/12/21/questioning-the-food-safety-aspects-of-3d-printed-objects/",
-   "date": "2026-12-21T17:52:42+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/cookiecutter_plate_cnckitchen.jpg",
-   "why": "The popular assumption that all FDM 3D prints are unsafe for food contact gets a nuanced reexamination. Understanding the additive materials and potential contamination risks helps makers safely navigate holiday cookie cutters and kitchen prints.",
-   "dept": "from the curiosity-never-sleeps dept.",
-   "summary": "A detailed look at FDM printing materials and bacterial contamination challenges the absolute rule against using 3D-printed items near food, highlighting hidden additives in common filaments."
-  },
-  {
-   "id": "92b8b5bd0dc3",
-   "feed": "kk",
-   "title": "Developer Builds Shape-Morphing Silicone Camera Lens Inspired by the Human Eye",
-   "link": "https://hackaday.com/2026/12/20/camera-lens-changes-shape-to-adjust-focus/",
-   "date": "2026-12-21T01:57:18+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/deforming_lens.png",
-   "why": "This hardware hack explores optical engineering by mimicking how biological eyes adjust focal length rather than physically shifting elements. It's a clever mechanical solution to a traditional camera design problem.",
-   "dept": "from the biological-optics dept.",
-   "summary": "Inspired by the human eye's ciliary muscles, a maker created a shape-morphing camera lens out of transparent silicone controlled by a 3D-printed iris mechanism. Instead of moving elements closer to the sensor, the lens physically alters its curvature to adjust focus."
   }
  ]
 }
