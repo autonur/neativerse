@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:56:43+00:00",
+ "generated": "2026-12-30T19:38:59+00:00",
  "feeds": [
   {
    "id": "neat",
@@ -1576,6 +1576,71 @@
    "summary": "Zoologist Hanna Rosti spends many evenings listening for eastern tree hyraxes on Unguja, Zanzibar's main island. She and other scientists think the island's animals are distinct from the similar hyraxes around Kilimanjaro. They need cool caves or hollow trees for shelter, and those are in short supply."
   },
   {
+   "id": "1dd0330231cf",
+   "feed": "kk",
+   "title": "James Webb Space Telescope Identifies Candidate Earliest Stars in Ancient Galaxy Hebe",
+   "link": "https://www.universetoday.com/articles/jwst-spies-more-of-the-earliest-stars-in-the-universe",
+   "date": "2026-12-30T15:57:44+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6_20261229_203101.jpg",
+   "why": "Observations from the James Webb Space Telescope have revealed an ancient galaxy dubbed Hebe, captured as it appeared when the universe was only 440 million years old. The galaxy appears to contain a large population of stars matching theoretical models for the very first stellar generations. This provides astronomers with critical empirical data to test models of early cosmic evolution and primordial star formation.",
+   "dept": "from the what-are-you-doing-back-then dept.",
+   "summary": "Using data from the James Webb Space Telescope, astronomers have spotted an ancient galaxy named Hebe from just 440 million years after the Big Bang. The galaxy exhibits stellar populations that closely match theoretical models of the earliest stars in the universe."
+  },
+  {
+   "id": "038800f61be5",
+   "feed": "kk",
+   "title": "Astronomers Analyze Moderately Eccentric Orbit of Forming Protoplanet WISPIT 2b",
+   "link": "https://www.universetoday.com/articles/forming-planet-wispit-2b-shows-moderately-eccentric-orbit",
+   "date": "2026-12-30T15:56:44+00:00",
+   "category": "Astronomy and Space",
+   "source": "universetoday.com",
+   "image": "https://www.universetoday.com/article_images/VLT_images_of_two_planets_forming_around_the_young_star_WISPIT_2_eso2604a_20261230_030928.jpg",
+   "why": "Studying planetary embryos in active systems provides valuable insight into the dynamical conditions that governed our own solar system during its infancy. Analyzing the orbit of protoplanet WISPIT 2b helps researchers understand how eccentricities develop in planetary systems early in their formation lifecycle.",
+   "dept": "from the stellar-nursery dept.",
+   "summary": "Astronomers have examined the orbital characteristics of forming protoplanet WISPIT 2b, revealing a moderately eccentric orbit that offers new clues about early planetary system dynamics and evolution."
+  },
+  {
+   "id": "a201fbf08355",
+   "feed": "kk",
+   "title": "Severe Winter Storm Brings Heavy Snow and Blizzard Warnings to California's Sierra Nevada Region",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYURsLWdjVzFYaEtUQ1IxY3VHWnRIQk9rOHlUd1VRcVNWQzJwMEJWT3lpNVFBNEJ5QXVhYWd3Mng4bVNxTnI5RnRNdWpjeENBMlNlU3E2M3EzbHlFdFBIX0MwUTZKVXV5bExxTU9aUEM5NmtVZE93QUFUaHdzdkkzX3JucXp2blZpcU95LWdLN0p6TG5KcDJ1VzJhSU9PdElnS2fSAacBQVVfeXFMTkZDV2hJZkRQS3dNSWxxdzNEcklwRnBINFJzczluRUZ5SXNtTDB2SXl2UnE1R29DS3A3NHFDRExybUN5YmV4MU1qbUx2NnJJVVRSdUlBcThBVVJ0akJ0MDNFVlJVazh3a29hLU5iYnlVczFaWkstUWNTR3pnaXVhN0R4bHgtN2lhOGN2b0ViZUFkejU0VXE3U0h6NThybENyRDlvMEs1eXM?oc=5",
+   "date": "2026-12-30T15:55:44+00:00",
+   "category": "Weather & Meteorology",
+   "source": "news.google.com",
+   "image": "",
+   "why": "This major meteorological event highlights extreme winter weather patterns along the West Coast, bringing significant disruptions, heavy snowfall, and blizzard conditions to regional mountain passes.",
+   "dept": "from the winter-wonderland-warning dept.",
+   "summary": "A powerful winter storm moving into California has triggered severe blizzard warnings across the Sierra Nevada mountains, with heavy snow accumulations and strong winds prompting major ski resorts to close ahead of the New Year."
+  },
+  {
+   "id": "f1315c136ee7",
+   "feed": "kk",
+   "title": "Hackers Demonstrate Lockpicking Forensic Techniques and Electronic Attacks at 40c3",
+   "link": "https://hackaday.com/2026/12/29/40c3-key-knowledge-in-lockpicking/",
+   "date": "2026-12-30T15:54:44+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/40c3-3381-eng-deu-pol-key-knowledge-for-model-citizens-lockpicking-hd-mp4-shot0010_featured.png",
+   "why": "A comprehensive presentation at the 40c3 conference explored modern lockpicking states of the art, ranging from physical forensics and 3D-printed imprinting keys to attacks against ultrawideband car keys and electronic cylinders. It offers deep technical insights into the physical vulnerabilities of security hardware.",
+   "dept": "from the physical-security dept.",
+   "summary": "Presenters at the 40c3 conference detailed advanced lockpicking methods, physical forensic scratch analysis, 3D printing techniques for defeating complex locks, and security evaluations of electronic access systems."
+  },
+  {
+   "id": "7b40bbfee668",
+   "feed": "kk",
+   "title": "Developer Builds Userspace USB Wi-Fi Driver for Android Without Root Access",
+   "link": "https://hackaday.com/2026/12/29/a-usb-wifi-driver-for-android-userspace/",
+   "date": "2026-12-30T15:53:44+00:00",
+   "category": "DotNet and Development",
+   "source": "hackaday.com",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/android-usb-net-featured.jpg",
+   "why": "This clever engineering workaround demonstrates how to extend the useful life of older hardware by leveraging userspace APIs. By packaging a Linux network driver into an Android VPN application structure, the project enables USB Wi-Fi connectivity on devices with damaged internal wireless chips without requiring root access.",
+   "dept": "from the driver-seat dept.",
+   "summary": "A developer has successfully created a userspace USB wireless network driver for Android devices, utilizing system VPN APIs to provide connectivity on phones with broken internal Wi-Fi without needing root permissions."
+  },
+  {
    "id": "3275310fa338",
    "feed": "kk",
    "title": "Simplifying GOES Weather Satellite Reception and Monitoring with Open-Source Tools",
@@ -3069,71 +3134,6 @@
    "why": "An ingenious mechanical build demonstrates traditional agricultural processing using human power rather than heavy machinery.",
    "dept": "from the human-horsepower dept.",
    "summary": "Greenhill Forge constructed a bicycle-powered thresher to separate grain from chaff for homegrown wheat and barley, utilizing a rotating drum with metal flails and a fan."
-  },
-  {
-   "id": "3f8d4883d75d",
-   "feed": "kk",
-   "title": "Security Audit Reveals Outdated Linux and Missing Enclaves in Sony Camera C2PA Implementation",
-   "link": "https://hackaday.com/2026/12/21/sony-cameras-security-features-lacking/",
-   "date": "2026-12-22T15:08:28+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/sony-camera-main.jpg",
-   "why": "A security analysis highlights significant hardware and software vulnerabilities in camera implementations designed for cryptographic content provenance.",
-   "dept": "from the chain-of-trust dept.",
-   "summary": "Testing by David demonstrates that a Sony camera utilizing C2PA standards runs an outdated Linux kernel and lacks secure boot chains, secure enclaves, and memory protection hardware."
-  },
-  {
-   "id": "1551ef15a981",
-   "feed": "kk",
-   "title": "Builder Engineers Sub-250 Gram Long-Range Flying Wing Drone",
-   "link": "https://hackaday.com/2026/12/21/making-a-sub-250-gram-long-range-flying-wing-drone/",
-   "date": "2026-12-22T15:07:28+00:00",
-   "category": "DotNet and Development",
-   "source": "hackaday.com",
-   "image": "https://hackaday.com/wp-content/uploads/2026/12/long-range_drone_adam_hajek_youtube.jpg",
-   "why": "A lightweight drone build demonstrates clever optimizations to squeeze maximum flight range into a sub-250 gram regulatory category.",
-   "dept": "from the featherweight-aviation dept.",
-   "summary": "Adam Hajek designed a foam flying wing drone that stays under the 250-gram limit for EU regulations while achieving long-range autonomous flight capabilities through component optimization."
-  },
-  {
-   "id": "994efc1a6ecb",
-   "feed": "kk",
-   "title": "Microsoft .NET 11 Previews Unified AI Primitives and Agentic Workflow Support",
-   "link": "https://devblogs.microsoft.com/dotnet/whats-new-for-ai-dotnet-11/",
-   "date": "2026-12-22T15:06:28+00:00",
-   "category": "DotNet and Development",
-   "source": "devblogs.microsoft.com",
-   "image": "https://devblogs.microsoft.com/dotnet/wp-content/uploads/sites/10/2026/12/whats-new-meai-dotnet-11-thumbnail.webp",
-   "why": "An overview of upcoming .NET features highlights how core primitives like IChatClient are evolving to support multi-step agent workflows and software factories.",
-   "dept": "from the context-engineering dept.",
-   "summary": "Microsoft details how Microsoft.Extensions.AI is adapting to fast-moving industry patterns, building on foundational primitives for intelligence, context, tools, and evaluations in .NET 11."
-  },
-  {
-   "id": "45ac72f92f8a",
-   "feed": "kk",
-   "title": "NASA Mars Odyssey Orbiter Concludes 25-Year Mission",
-   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "date": "2026-12-22T00:49:58+00:00",
-   "category": "Astronomy and Space",
-   "source": "nasa.gov",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-   "why": "Mars Odyssey holds the record as NASA's longest-running mission at the Red Planet, providing foundational data for decades of exploration. Recognizing the end of this workhorse orbiter marks a major milestone in planetary science.",
-   "dept": "from the curiosity-never-sleeps dept.",
-   "summary": "NASA's 2001 Mars Odyssey orbiter has officially entered safe mode and ended its quarter-century mapping mission after depleting its propellant reserves. The long-running spacecraft mapped Martian ice, chemistry, and surface elements to help scientists evaluate future landing sites. Final images transmitted from the orbiter capture cratered Martian landscapes, including views of Gale Crater and Mount Sharp."
-  },
-  {
-   "id": "2e4973685479",
-   "feed": "kk",
-   "title": "Astronomy Picture of the Day Details the Great Barred Spiral Galaxy",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-   "date": "2026-12-22T00:48:58+00:00",
-   "category": "Astronomy and Space",
-   "source": "science.nasa.gov",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&h=2048&fit=clip",
-   "why": "High-resolution astrophotography features paired with accessible astronomical explanations offer a great look at deep-space structures without sensationalism.",
-   "dept": "from the curiosity-never-sleeps dept.",
-   "summary": "NASA's latest Astronomy Picture of the Day highlights NGC 1365, commonly known as the Great Barred Spiral Galaxy. The detailed view showcases the sweeping stellar arms of this massive island universe surrounded by sparse cosmic void. Foreground stars belonging to the Milky Way are visible across the frame."
   }
  ]
 }
